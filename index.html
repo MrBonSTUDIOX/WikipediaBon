@@ -315,7 +315,7 @@ footer .flogo{display:inline-block;line-height:0}footer .flogo img{width:130px;h
 
 <script>
 /* ---- media files: everything lives in the images/ and  folders ---- */
-const IMG={"clock-bon":"Character/clock-bon.png","mrbon-star":"Character/mrbon-star.png","plant-bon":"Character/plant-bon.png","mrbon-glitch":"Character/mrbon-glitch.png","alien-bon":"Character/alien-bon.png","robon-phase-1-5":"Character/robon-phase-1-5.png","mrbon-plushie":"Character/mrbon-plushie.png","skateboard-bon":"Character/skateboard-bon.png","boxing-bon":"Character/boxing-bon.png","chef-bon":"Character/chef-bon.png","general-bon":"Character/general-bon.png","mini-bon": "Character/mini-bon.png", "bon-saw": "Character/bon-saw.png", "mrbon-bee": "Character/mrbon-bee.png", "mrbon-toxic": "Character/MrBon-Toxic.png", "cartoon-bon": "Character/Cartoon-Bon.png", "bonsquad": "Character/BonSquad.png", "mrbon-galaxy": "Character/mrbon-galaxy.png", "no-results": "no-results.png", "mrbonai": "Character/mrbonai.png", "mrbon-studiox": "Character/mrbon-studiox.png", "super-massive-black-hole-bon": "Character/super-massive-black-hole-bon.png", "virus-head": "mrbon-virus-head.png", "moon-bon": "Character/moon-bon.png", "moon-blood-bon": "Character/moon-blood-bon.png", "mrbon-exe": "Character/mrbon-exe.png", "mrbon-exeller": "Character/mrbon-exeller.png", "mrbon-virus": "Character/mrbon-virus.png", "mrbon-smile": "Character/mrbon-smile.png", "panda-bon": "Character/panda-bon.png", "black-bon": "Character/black-bon.png", "mrbon": "Character/mrbon.png", "mrbons": "Character/mrbons.png", "mrbonv": "Character/mrbonv.png", "mrbonx": "Character/mrbonx.png", "polar-bon": "Character/polar-bon.png", "black-hole-bon": "Character/black-hole-bon.png", "mrbon-ghost": "Character/mrbon-ghost.png", "spooky-bon": "Character/spooky-bon.png", "festive-bon": "Character/festive-bon.png", "mrbon-shadow": "Character/mrbon-shadow.png", "mrbon-void": "Character/mrbon-void.png"};
+const IMG={"disco-bon-red":"Character/disco-bon-color/disco-bon-red.png","disco-bon-orange":"Character/disco-bon-color/disco-bon-orange.png","disco-bon-yellow":"Character/disco-bon-color/disco-bon-yellow.png","disco-bon-green":"Character/disco-bon-color/disco-bon-green.png","disco-bon-cyan":"Character/disco-bon-color/disco-bon-cyan.png","disco-bon-blue":"Character/disco-bon-color/disco-bon-blue.png","disco-bon-purple":"Character/disco-bon-color/disco-bon-purple.png","disco-bon-pink":"Character/disco-bon-color/disco-bon-pink.png","clock-bon":"Character/clock-bon.png","mrbon-star":"Character/mrbon-star.png","plant-bon":"Character/plant-bon.png","mrbon-glitch":"Character/mrbon-glitch.png","alien-bon":"Character/alien-bon.png","robon-phase-1-5":"Character/robon-phase-1-5.png","mrbon-plushie":"Character/mrbon-plushie.png","skateboard-bon":"Character/skateboard-bon.png","boxing-bon":"Character/boxing-bon.png","chef-bon":"Character/chef-bon.png","general-bon":"Character/general-bon.png","mini-bon": "Character/mini-bon.png", "bon-saw": "Character/bon-saw.png", "mrbon-bee": "Character/mrbon-bee.png", "mrbon-toxic": "Character/MrBon-Toxic.png", "cartoon-bon": "Character/Cartoon-Bon.png", "bonsquad": "Character/BonSquad.png", "mrbon-galaxy": "Character/mrbon-galaxy.png", "no-results": "no-results.png", "mrbonai": "Character/mrbonai.png", "mrbon-studiox": "Character/mrbon-studiox.png", "super-massive-black-hole-bon": "Character/super-massive-black-hole-bon.png", "virus-head": "mrbon-virus-head.png", "moon-bon": "Character/moon-bon.png", "moon-blood-bon": "Character/moon-blood-bon.png", "mrbon-exe": "Character/mrbon-exe.png", "mrbon-exeller": "Character/mrbon-exeller.png", "mrbon-virus": "Character/mrbon-virus.png", "mrbon-smile": "Character/mrbon-smile.png", "panda-bon": "Character/panda-bon.png", "black-bon": "Character/black-bon.png", "mrbon": "Character/mrbon.png", "mrbons": "Character/mrbons.png", "mrbonv": "Character/mrbonv.png", "mrbonx": "Character/mrbonx.png", "polar-bon": "Character/polar-bon.png", "black-hole-bon": "Character/black-hole-bon.png", "mrbon-ghost": "Character/mrbon-ghost.png", "spooky-bon": "Character/spooky-bon.png", "festive-bon": "Character/festive-bon.png", "mrbon-shadow": "Character/mrbon-shadow.png", "mrbon-void": "Character/mrbon-void.png"};
 const SCREAM="scream.mp3";
 const MEDIA={
 "virus-jump":{a:"virus-1-second-jumpscare.mp3",pk:[43, 100, 94, 87, 86, 93, 92, 92, 86, 92, 90, 91, 89, 90, 83, 93, 91, 83, 96, 94, 86, 92, 85, 88, 92, 93, 91, 83],d:1.4},
@@ -875,6 +875,16 @@ General Bon has a metallic body, glowing goggles and sharp teeth. In his hands a
 General Bon can see opponents even through walls thanks to a special scanning system. This allows him to easily detect and find hidden enemies.
 
 Ability cooldown: 40 seconds.`},
+  {id:"b-disco-bon",builtin:true,name:"Disco Bon",rarity:"BonMax",photoURL:IMG["disco-bon-red"],colors:[IMG["disco-bon-red"],IMG["disco-bon-orange"],IMG["disco-bon-yellow"],IMG["disco-bon-green"],IMG["disco-bon-cyan"],IMG["disco-bon-blue"],IMG["disco-bon-purple"],IMG["disco-bon-pink"]],description:`# Personality
+
+"Time to have fun! Let's fill everything with bright colors, flashing lights, and music. It's time to dance!"
+
+# Ability: Disco Dance
+
+Disco Bon has two ways to make opponents dance:
+
+- Disco Ball: He throws a disco ball that forces enemies to dance for 15 seconds. During this time, they cannot attack or use abilities. They can only walk and jump.
+- Disco Aura: When an enemy gets close to Disco Bon, the same dancing effect activates for 10 seconds. During this time, enemies cannot attack or use abilities. They can only walk and jump.`},
 ];
 
 const ORDER=["Original",...RAR];
@@ -892,7 +902,7 @@ async function mkThumb(src){
     const b=await new Promise(ok=>c.toBlob(ok,"image/webp",.86));c.width=c.height=0;return b?URL.createObjectURL(b):null}catch(e){return null}}
 function pumpTh(){while(thBusy<2&&thQ.length){const j=thQ.shift();thBusy++;mkThumb(j.src).then(u=>{if(u)TH.set(j.src,u);j.ok(u)}).then(()=>{thBusy--;pumpTh()})}}
 function thumb(src){return TH.has(src)?Promise.resolve(TH.get(src)):new Promise(ok=>{thQ.push({src,ok});pumpTh()})}
-function loadImg(i){if(i.getAttribute("src")||i._ld)return;const s=i.dataset.src;i._r=0;i._ld=1;
+function loadImg(i){if(i.getAttribute("src")||i._ld)return;if(i._cols)i._cols.forEach(u=>thumb(u));const s=i.dataset.src;i._r=0;i._ld=1;
   i.onload=()=>i.classList.add("ld");
   i.onerror=()=>{if(!i.getAttribute("src"))return;i._r++;if(i._r===1)i.src=s;else if(i._r===2)i.src=s+"?r="+Date.now()};
   thumb(s).then(u=>{i._ld=0;i.src=u||s})}
@@ -901,6 +911,16 @@ function unloadImg(i){if(!i.getAttribute("src"))return;i.onload=i.onerror=null;i
 function unloadImg(i){if(!i.getAttribute("src"))return;i.onload=i.onerror=null;i.classList.remove("ld");i.removeAttribute("src")}
 const pio=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;const i=x.target.querySelector("img[data-src]");if(i)loadImg(i);pio.unobserve(x.target)}),{rootMargin:"700px 0px"});
 
+/* ---- Disco Bon: the photo changes every second (red > orange > yellow > green > cyan > blue > purple > pink > repeat) ---- */
+let discoK=0;
+function discoStep(){
+  if(document.hidden||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  discoK=(discoK+1)%8;
+  document.querySelectorAll(".card.disco.vis img").forEach(i=>{const cols=i._cols;if(!cols||!i.getAttribute("src"))return;const url=cols[discoK],k=discoK;
+    if(TH.has(url))i.src=TH.get(url);else thumb(url).then(u=>{if(k===discoK&&i.isConnected)i.src=u||url})});
+  const d=window._discoDet;if(d&&d.isConnected&&!$("ovDet").hidden)d.src=d._cols[discoK];
+}
+setInterval(discoStep,1000);
 /* ---- canvas effects for BonULTRA cards ---- */
 /* ---- Clock Bon: real local time drawn on his face (HH:MM), updates every minute ---- */
 function nowHM(){const d=new Date();return String(d.getHours()).padStart(2,"0")+":"+String(d.getMinutes()).padStart(2,"0")}
@@ -1002,10 +1022,10 @@ requestAnimationFrame(tick);
 let term="",rf="",LIST=[],shown=0;const PAGE=matchMedia("(max-width:520px)").matches?8:6;
 const mio=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting))more()},{rootMargin:"600px"});
 function card(c){
-  const d=document.createElement("div");d.className="card "+slug(c.rarity)+(c.fx?" "+c.fx:"");
+  const d=document.createElement("div");d.className="card "+slug(c.rarity)+(c.fx?" "+c.fx:"")+(c.colors?" disco":"");
   const inn=document.createElement("div");inn.className="in";
   const ph=document.createElement("div");ph.className="ph";
-  const im=new Image();im.dataset.src=c.photoURL;im.alt=c.name;ph.appendChild(im);
+  const im=new Image();im.dataset.src=c.photoURL;im.alt=c.name;if(c.colors)im._cols=c.colors;ph.appendChild(im);
   if(c.clock)ph.appendChild(clockSvg());
   if(c.fx==="galaxy")addFx(ph,"gal");else if(c.fx==="void")addFx(ph,"void");else if(c.fx==="mrstar")addFx(ph,"star");else if(c.rarity==="BonULTRA")addFx(ph,"bh");
   const m=document.createElement("div");m.className="meta";
@@ -1057,7 +1077,7 @@ const PHT=new Map();
 function detail(c){
   if(c&&c.id==="b-chef-bon"&&window.chefSay)window.chefSay();
   const b=$("det");b.innerHTML="";
-  const im=new Image();im.src=c.photoURL;im.alt=c.name;im.decoding="async";const imw=c.clock?clockWrap(im):im;
+  const im=new Image();im.src=c.photoURL;im.alt=c.name;im.decoding="async";window._discoDet=c.colors?(im._cols=c.colors,c.colors.forEach(u=>{new Image().src=u}),im):null;const imw=c.clock?clockWrap(im):im;
   const h=document.createElement("h3");h.textContent=c.name;h.className="notranslate";h.style.margin="14px 0 6px";
   const r=document.createElement("span");r.className="chip notranslate t-"+c.rarity.toLowerCase().replace(/\s+/g,"-");r.textContent=c.rarity;r.style.display="inline-block";
   const x=document.createElement("div");x.className="row";x.innerHTML='<button class="btn">Close</button>';x.firstChild.onclick=()=>hide("ovDet");
