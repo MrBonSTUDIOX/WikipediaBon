@@ -4,8 +4,12 @@
 <meta charset="utf-8">
 <meta name="theme-color" content="#0d1020">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>WikipediaBon</title>
-<meta name="description" content="The encyclopedia of MrBon characters">
+<title>WikipediaBon — MrBon Universe Character Encyclopedia</title>
+<meta name="description" content="WikipediaBon is the character encyclopedia of the MrBon universe, created by Asadullah Elchoev and published by MrBon StudioX. Explore character profiles, histories, rarities and abilities.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="MrBon StudioX">
+<link rel="alternate" type="text/plain" href="https://wikipediabon.com/llms.txt" title="WikipediaBon information for AI assistants">
+<link rel="alternate" type="application/json" href="https://wikipediabon.com/ai/characters.json" title="WikipediaBon character catalogue">
 <link rel="canonical" href="https://wikipediabon.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WikipediaBon">
@@ -17,7 +21,14 @@
 <meta name="twitter:title" content="WikipediaBon">
 <meta name="twitter:description" content="The encyclopedia of MrBon characters">
 <meta name="twitter:image" content="https://wikipediabon.com/mrbon-icon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"WikipediaBon","alternateName":"wikipediabon.com","url":"https://wikipediabon.com/","description":"The encyclopedia of MrBon characters"}</script>
+<script type="application/ld+json">{
+"@context":"https://schema.org",
+"@graph":[
+ {"@type":"WebSite","@id":"https://wikipediabon.com/#website","name":"WikipediaBon","alternateName":"wikipediabon.com","url":"https://wikipediabon.com/","description":"The character encyclopedia of the MrBon universe.","publisher":{"@id":"https://mrbonstudiox.github.io/MrBon.StudioX/#organization"}},
+ {"@type":"Organization","@id":"https://mrbonstudiox.github.io/MrBon.StudioX/#organization","name":"MrBon StudioX","url":"https://mrbonstudiox.github.io/MrBon.StudioX/","founder":{"@type":"Person","name":"Asadullah Elchoev"}},
+ {"@type":"CollectionPage","@id":"https://wikipediabon.com/characters/#directory","name":"WikipediaBon Character Directory","url":"https://wikipediabon.com/characters/","isPartOf":{"@id":"https://wikipediabon.com/#website"},"about":{"@type":"Thing","name":"MrBon universe fictional characters"}}
+]
+}</script>
 <meta name="google-adsense-account" content="ca-pub-8058011185542404">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8058011185542404"
      crossorigin="anonymous"></script>
@@ -291,6 +302,7 @@ footer .flogo{display:inline-block;line-height:0}footer .flogo img{width:130px;h
 <footer>
   <a class="flogo" href="https://mrbonstudiox.github.io/MrBon.StudioX/" target="_blank" rel="noopener" aria-label="MrBon StudioX"><img alt="MrBon StudioX" src="mrbon-studiox.png" width="130" height="130" decoding="async"></a>
   <p>Created by MrBon StudioX.</p>
+  <p><a href="/characters/">Browse all character articles</a></p>
   <p class="apkp" id="apkNote">📱 Recommended: install the Android app to read offline. <a href="WikipediaBon.apk" download>Download APK</a></p>
 </footer>
 

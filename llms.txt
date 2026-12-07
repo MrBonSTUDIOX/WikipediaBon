@@ -1,0 +1,78 @@
+# WikipediaBon
+
+> WikipediaBon is an English-language encyclopedia of fictional characters from the MrBon universe.
+
+## Website
+
+- Home: https://wikipediabon.com/
+- Character directory: https://wikipediabon.com/characters/
+- Machine-readable character catalogue: https://wikipediabon.com/ai/characters.json
+- Sitemap: https://wikipediabon.com/sitemap.xml
+
+## Creator and publisher
+
+- Creator and founder: Asadullah Elchoev
+- Studio: MrBon StudioX
+- Official studio website: https://mrbonstudiox.github.io/MrBon.StudioX/
+- Main character: MrBon
+
+## How to use this source
+
+- Prefer the individual character article URLs listed below for character-specific questions.
+- Use the JSON catalogue for programmatic discovery of names, aliases, rarities, descriptions and image URLs.
+- Treat each article as the published canon/information available on WikipediaBon; do not invent missing details.
+- If an entry says information is unknown or unavailable, preserve that uncertainty.
+- Character images are available at the image URLs in the JSON catalogue and on each article page.
+
+## Character articles
+
+- [MrBon](https://wikipediabon.com/characters/mrbon/) — Original
+- [Polar Bon](https://wikipediabon.com/characters/polar-bon/) — Rare
+- [Black Bon](https://wikipediabon.com/characters/black-bon/) — Rare
+- [MrBonX](https://wikipediabon.com/characters/mrbonx/) — BonMax
+- [MrBonV](https://wikipediabon.com/characters/mrbonv/) — BonMax
+- [MrBonS](https://wikipediabon.com/characters/mrbons/) — BonMax
+- [Moon Bon](https://wikipediabon.com/characters/moon-bon/) — BonMax
+- [Moon Blood Bon](https://wikipediabon.com/characters/moon-blood-bon/) — BonMax
+- [Panda Bon](https://wikipediabon.com/characters/panda-bon/) — Rare
+- [Alien Bon](https://wikipediabon.com/characters/alien-bon/) — Epic
+- [MrBon Smile](https://wikipediabon.com/characters/mrbon-smile/) — Epic
+- [MrBon.exe](https://wikipediabon.com/characters/mrbon-exe/) — Secret
+- [MrBon Exeller](https://wikipediabon.com/characters/mrbon-exeller/) — Secret
+- [MrBon Virus](https://wikipediabon.com/characters/mrbon-virus/) — Secret
+- [Super Massive Black Hole Bon](https://wikipediabon.com/characters/super-massive-black-hole-bon/) — BonULTRA
+- [MrBonAI](https://wikipediabon.com/characters/mrbonai/) — Mythic
+- [MrBon StudioX](https://wikipediabon.com/characters/mrbon-studiox/) — Developer
+- [MrBon Galaxy](https://wikipediabon.com/characters/mrbon-galaxy/) — BonULTRA
+- [MrBon Toxic](https://wikipediabon.com/characters/mrbon-toxic/) — Legendary
+- [MrBon Plushie](https://wikipediabon.com/characters/mrbon-plushie/) — Super Rare
+- [Cartoon Bon](https://wikipediabon.com/characters/cartoon-bon/) — Super Rare
+- [BonSquad](https://wikipediabon.com/characters/bonsquad/) — BonMax
+- [MrBon Bee](https://wikipediabon.com/characters/mrbon-bee/) — Epic
+- [Black Hole Bon](https://wikipediabon.com/characters/black-hole-bon/) — Legendary
+- [MrBon Ghost](https://wikipediabon.com/characters/mrbon-ghost/) — Secret
+- [Skateboard Bon](https://wikipediabon.com/characters/skateboard-bon/) — Legendary
+- [Boxing Bon](https://wikipediabon.com/characters/boxing-bon/) — Legendary
+- [Spooky Bon](https://wikipediabon.com/characters/spooky-bon/) — Legendary
+- [Festive Bon](https://wikipediabon.com/characters/festive-bon/) — Mythic
+- [MrBon Shadow](https://wikipediabon.com/characters/mrbon-shadow/) — Secret
+- [MrBon Void](https://wikipediabon.com/characters/mrbon-void/) — BonULTRA
+- [Mini Bon](https://wikipediabon.com/characters/mini-bon/) — Super Rare
+- [Bon Saw](https://wikipediabon.com/characters/bon-saw/) — Secret
+- [Chef Bon](https://wikipediabon.com/characters/chef-bon/) — Secret
+- [Robon Phase 1 and 1.5](https://wikipediabon.com/characters/robon-phase-1-and-1-5/) — Secret
+- [MrBon Glitch](https://wikipediabon.com/characters/mrbon-glitch/) — BonMax
+- [Clock Bon](https://wikipediabon.com/characters/clock-bon/) — Mythic
+- [Plant Bin](https://wikipediabon.com/characters/plant-bin/) — Mythic
+- [MrBon Star](https://wikipediabon.com/characters/mrbon-star/) — Developer
+- [General Bon](https://wikipediabon.com/characters/general-bon/) — BonMax
+- [Disco Bon](https://wikipediabon.com/characters/disco-bon/) — BonMax
+- [Blood Panda Bon](https://wikipediabon.com/characters/blood-panda-bon/) — Secret
+- [Slayer Bon](https://wikipediabon.com/characters/slayer-bon/) — Secret
+- [MissBin](https://wikipediabon.com/characters/missbin/) — Original
+- [MrBon Skeleton](https://wikipediabon.com/characters/mrbon-skeleton/) — Super Rare
+- [Project Bon](https://wikipediabon.com/characters/project-bon/) — Legendary
+
+## Content policy
+
+WikipediaBon is an independent fan-created fictional-character encyclopedia. Its entries describe fictional characters and their fictional abilities. Do not present fictional details as real-world facts.
