@@ -1,0 +1,514 @@
+{
+  "name": "WikipediaBon",
+  "description": "Machine-readable catalogue of published built-in MrBon universe character entries.",
+  "source": "https://wikipediabon.com",
+  "characters": [
+    {
+      "id": "builtin-mrbon",
+      "name": "MrBon",
+      "aliases": "MrBon Gold Diamond Emerald Ruby Gem",
+      "rarity": "Original",
+      "description": "# MrBon — History and Origin\n\n# Origin\n\nMrBon is an original fictional character from the Nightmare universe, created by Asadullah Elchoev.\n\nThe character was originally called Buggy, but later received the name MrBon.\n\nAccording to his story, MrBon was born on July 20, 2000, in Chechnya. He had no family, and under unknown circumstances he ended up in a forest.\n\n# The event of July 27, 2011\n\nOn July 27, 2011, an event took place that changed MrBon's life forever.\n\nWhile in the forest, he drank water from a river near Toxic. After that, his condition sharply worsened. He fell ill, and his body began to undergo unknown changes.\n\nAbout 19 hours later, a large-scale transformation took place.\n\nHis fur, teeth, body and blood changed. His blood turned dark red. His body became extraordinarily durable and resistant to damage.\n\nThis event marked the beginning of a new stage of MrBon's existence.\n\n# Appearance\n\nMrBon has a brown bear appearance. His distinctive feature is a bright blue scarf or collar.\n\nHis usual look can seem friendly and relatively calm. However, behind this appearance hides an extremely dangerous creature.\n\nThere is also a sinister form of MrBon, with a more frightening look.\n\n# Physical characteristics\n\nAccording to the character's stats:\n\n- Height: 250 cm.\n- Weight: 950 kg.\n- Speed: 30–40 km/h.\n- Blood: dark red.\n- Skin and body: extremely durable.\n- Teeth and claws: dangerous.\n\nHis physical abilities greatly exceed those of an ordinary bear.\n\n# Character and behavior\n\nMrBon has unpredictable behavior.\n\nHe can be friendly if he has no tasks or reasons to attack. However, under certain circumstances he is able to switch instantly to aggressive behavior and attack an opponent.\n\nMrBon hardly feels fear. His behavior depends on the situation and circumstances.\n\n# Danger\n\nMrBon is considered one of the most dangerous predators of the Nightmare universe.\n\nHis unusual physical durability, aggressive reactions and unpredictable behavior make him an extremely dangerous opponent.\n\nHe is not an ordinary bear: the 2011 transformation completely changed his body and made him an unusual creature.\n\n# Conclusion\n\nMrBon is a fictional creature with his own origin story, unusual physiology and an unpredictable character.\n\nHis story begins with his birth in 2000 and the key event of July 27, 2011, after which he turned into a dangerous Nightmare predator.",
+      "image": "https://wikipediabon.com/Character/mrbon.png",
+      "url": "https://wikipediabon.com/characters/mrbon/",
+      "variants_or_phases": [
+        {
+          "t": "Original",
+          "n": "MrBon",
+          "d": "="
+        },
+        {
+          "t": "Gold",
+          "n": "MrBon Gold",
+          "d": "Unknown."
+        },
+        {
+          "t": "Diamond",
+          "n": "MrBon Diamond",
+          "d": "Unknown."
+        },
+        {
+          "t": "Emerald",
+          "n": "MrBon Emerald",
+          "d": "Unknown."
+        },
+        {
+          "t": "Ruby",
+          "n": "MrBon Ruby",
+          "d": "Unknown."
+        }
+      ]
+    },
+    {
+      "id": "b-polar-bon",
+      "name": "Polar Bon",
+      "aliases": "",
+      "rarity": "Rare",
+      "description": "A polar bear of the MrBon universe: light gray fur and a cyan scarf.",
+      "image": "https://wikipediabon.com/Character/polar-bon.png",
+      "url": "https://wikipediabon.com/characters/polar-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-black-bon",
+      "name": "Black Bon",
+      "aliases": "",
+      "rarity": "Rare",
+      "description": "A black bear of the MrBon universe with a yellow scarf.",
+      "image": "https://wikipediabon.com/Character/black-bon.png",
+      "url": "https://wikipediabon.com/characters/black-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbonx",
+      "name": "MrBonX",
+      "aliases": "",
+      "rarity": "BonMax",
+      "description": "A bear of the MrBon universe: gray-brown fur, red eyes, a red scarf and a red X mark on the chest.",
+      "image": "https://wikipediabon.com/Character/mrbonx.png",
+      "url": "https://wikipediabon.com/characters/mrbonx/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbonv",
+      "name": "MrBonV",
+      "aliases": "",
+      "rarity": "BonMax",
+      "description": "A light blue bear of the MrBon universe: white eyes, a pale scarf and a white V mark on the chest.",
+      "image": "https://wikipediabon.com/Character/mrbonv.png",
+      "url": "https://wikipediabon.com/characters/mrbonv/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbons",
+      "name": "MrBonS",
+      "aliases": "",
+      "rarity": "BonMax",
+      "description": "A green bear of the MrBon universe: a bright green scarf and an S mark on the chest.",
+      "image": "https://wikipediabon.com/Character/mrbons.png",
+      "url": "https://wikipediabon.com/characters/mrbons/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-moon-bon",
+      "name": "Moon Bon",
+      "aliases": "",
+      "rarity": "BonMax",
+      "description": "Unknown.",
+      "image": "https://wikipediabon.com/Character/moon-bon.png",
+      "url": "https://wikipediabon.com/characters/moon-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-moon-blood-bon",
+      "name": "Moon Blood Bon",
+      "aliases": "",
+      "rarity": "BonMax",
+      "description": "Unknown.",
+      "image": "https://wikipediabon.com/Character/moon-blood-bon.png",
+      "url": "https://wikipediabon.com/characters/moon-blood-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-panda-bon",
+      "name": "Panda Bon",
+      "aliases": "",
+      "rarity": "Rare",
+      "description": "Unknown.",
+      "image": "https://wikipediabon.com/Character/panda-bon.png",
+      "url": "https://wikipediabon.com/characters/panda-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-alien-bon",
+      "name": "Alien Bon",
+      "aliases": "",
+      "rarity": "Epic",
+      "description": "Alien Bon is a mysterious alien creature with the ability to control the brains of other players.\n\n# Abilities\n\n- Can fully take over a player's brain for 10 seconds.\n- After using the ability, he needs 20 seconds to recharge.\n- There is a 10% chance that the player will die completely because of the effect on the brain.\n\nAlien Bon is a serious threat to everyone who falls under his control.",
+      "image": "https://wikipediabon.com/Character/alien-bon.png",
+      "url": "https://wikipediabon.com/characters/alien-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-smile",
+      "name": "MrBon Smile",
+      "aliases": "",
+      "rarity": "Epic",
+      "description": "A smiling MrBon who appears in stores every September 19.",
+      "image": "https://wikipediabon.com/Character/mrbon-smile.png",
+      "url": "https://wikipediabon.com/characters/mrbon-smile/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-exe",
+      "name": "MrBon.exe",
+      "aliases": "",
+      "rarity": "Secret",
+      "description": "An .exe program that looks like an application from a computer. It can become stronger if it transforms further. Nothing else is known.",
+      "image": "https://wikipediabon.com/Character/mrbon-exe.png",
+      "url": "https://wikipediabon.com/characters/mrbon-exe/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-exeller",
+      "name": "MrBon Exeller",
+      "aliases": "",
+      "rarity": "Secret",
+      "description": "The one who wears a broken smiley face. His team is MrBon.exe.",
+      "image": "https://wikipediabon.com/Character/mrbon-exeller.png",
+      "url": "https://wikipediabon.com/characters/mrbon-exeller/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-virus",
+      "name": "MrBon Virus",
+      "aliases": "",
+      "rarity": "Secret",
+      "description": "A dangerous virus that can infect any device, such as a computer, a laptop or a phone. It cannot be removed; only IronTurboMax can get rid of it, acting as an antivirus. It can also use an ability to fly: flying stars. If you touch one, a download starts and the infection begins and lasts 1 minute. Every 20 seconds it causes a virus glitch.",
+      "image": "https://wikipediabon.com/Character/mrbon-virus.png",
+      "url": "https://wikipediabon.com/characters/mrbon-virus/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-smbb",
+      "name": "Super Massive Black Hole Bon",
+      "aliases": "",
+      "rarity": "BonULTRA",
+      "description": "Supermassive Black Hole Bon is an extremely rare BonUltra entity in the MrBon universe. It is associated with black holes and possesses extraordinary gravitational power, allowing it to create black holes in multiple locations and gradually absorb players. It is considered impossible to defeat.\n\n# Overview\n\nAttribute | Information\nName | Supermassive Black Hole Bon\nClassification | BonUltra\nType | Cosmic Entity / Black Hole\nRarity | Extremely Rare\nLocation | Inside a black hole\nAbilities | Black Hole Creation, Player Absorption, Gravity Manipulation\nWeakness | None known\nDefeatability | Impossible\nLimiting Force | AntiHole\n\n# Description\n\nSupermassive Black Hole Bon is one of the rarest BonUltra entities that can be encountered inside a black hole. Despite its extremely rare appearance, it possesses extraordinary power far beyond that of black holes found in the real universe.\n\nUnlike ordinary black holes, Supermassive Black Hole Bon can create black holes in various locations. These black holes can appear throughout the surrounding environment, making its presence extremely dangerous and unpredictable.\n\nIt also possesses the ability to gradually absorb players through its gravitational force. Once a player is affected, they can slowly be pulled toward it and eventually consumed.\n\n# Abilities\n\n## Black Hole Everywhere\n\nSupermassive Black Hole Bon can generate black holes in multiple locations. These black holes may appear throughout the surrounding environment, creating dangerous gravitational zones.\n\n## Player Absorption\n\nIt can gradually absorb players using its immense gravitational force. The absorption process can progressively pull a player toward the black hole until they are completely consumed.\n\n## Supermassive Gravity\n\nIts gravitational power is significantly stronger than that of real-life black holes. Its influence is beyond ordinary physical limitations.\n\n## AntiHole\n\nAntiHole is a special force that prevents Supermassive Black Hole Bon from consuming absolutely everything. Despite its immense power, AntiHole acts as a limitation that prevents the complete destruction and absorption of the entire universe.\n\nAntiHole does not make Supermassive Black Hole Bon defeatable. It only prevents its absorption ability from consuming everything without restriction.\n\n# Rarity\n\nSupermassive Black Hole Bon belongs to the BonUltra classification, making it extraordinarily rare. Its appearance is extremely uncommon, even when exploring inside a black hole.\n\nMost players may never encounter it during their exploration of the MrBon universe.\n\n# Defeat\n\nSupermassive Black Hole Bon is impossible to defeat. No known method can destroy it, and its extraordinary abilities make it an unbeatable entity.\n\nIt is not considered an ordinary boss that can be defeated through combat. Encountering it is instead considered an extremely dangerous event.\n\n# Trivia\n\n- It is classified as BonUltra.\n- It is extremely rare to encounter.\n- It can be found inside a black hole.\n- Its black holes are significantly more powerful than real-life black holes.\n- It can create black holes in various locations.\n- It can gradually absorb players.\n- It is impossible to defeat.\n- AntiHole prevents it from consuming absolutely everything.\n\n# Summary\n\nSupermassive Black Hole Bon is an extremely rare and undefeatable BonUltra entity possessing immense gravitational power. Its ability to create black holes, absorb players, and influence its surroundings makes it one of the most dangerous entities in the MrBon universe. Although it cannot be defeated, AntiHole prevents it from consuming absolutely everything.",
+      "image": "https://wikipediabon.com/Character/super-massive-black-hole-bon.png",
+      "url": "https://wikipediabon.com/characters/super-massive-black-hole-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbonai",
+      "name": "MrBonAI",
+      "aliases": "",
+      "rarity": "Mythic",
+      "description": "MrBonAI is an independent artificial intelligence project developed by MrBonSTUDIOX. It is a web-based AI assistant designed to provide users with an interactive conversational experience through a custom interface and backend infrastructure.\n\nMrBonAI integrates Google's Gemini AI models into its system, allowing users to communicate with artificial intelligence, ask questions, receive explanations, generate ideas, and engage in conversations.\n\n# Overview\n\nMrBonAI is designed as a web application accessible through a browser. Its architecture consists of a frontend interface, a backend API powered by Cloudflare Workers, authentication services, and AI integration.\n\nThe project aims to provide a simple and accessible AI chat experience while maintaining its own identity, infrastructure, and development ecosystem under the MrBonSTUDIOX brand.\n\n# Technology\n\nMrBonAI uses several technologies:\n\n- Google Gemini — artificial intelligence model used to generate responses.\n- Cloudflare Workers — backend infrastructure responsible for API requests and processing.\n- Supabase — authentication and backend services.\n- Google Authentication — account sign-in functionality.\n- GitHub Pages — hosting of the web interface.\n\n# How it works\n\nUsers access MrBonAI through its website and can sign in using their Google account. The application provides a conversational interface where users can submit messages.\n\nWhen a message is sent, the application communicates with its backend API hosted on Cloudflare Workers. The API processes the request and communicates with the Gemini AI service, which generates a response. The response is then returned to the application and displayed in the chat interface.\n\nDepending on the configuration, users may also provide their own Gemini API key through the application's key settings.\n\n# API\n\nMrBonAI includes its own backend API, which is designed to handle application requests and AI interactions.\n\nThe API includes endpoints such as:\n\n- \"/api/health\" — checks the API's operational status.\n- \"/api/chat\" — processes conversational requests and returns AI-generated responses.\n\n# Development\n\nMrBonAI is developed and maintained by MrBonSTUDIOX. The project is independently developed and may evolve over time through updates, new features, interface improvements, and changes to its backend architecture.\n\n# Project identity\n\nMrBonAI is part of the MrBonSTUDIOX ecosystem of independent projects. It is a separate AI application and is not itself a character within the fictional MrBon universe.\n\nWebsite: https://mrbonstudiox.github.io/MrBonAI/\nDeveloper: MrBonSTUDIOX\nAI provider: Google Gemini\nBackend: Cloudflare Workers\nAuthentication and backend services: Supabase",
+      "image": "https://wikipediabon.com/Character/mrbonai.png",
+      "url": "https://wikipediabon.com/characters/mrbonai/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-studiox",
+      "name": "MrBon StudioX",
+      "aliases": "",
+      "rarity": "Developer",
+      "description": "MrBonSTUDIOX is an independent creative studio and digital project brand founded by Asadullah Elchoev. The studio is associated with the development of video games, artificial intelligence projects, software, digital creations, and the fictional MrBon universe.\n\n# Overview\n\nMrBonSTUDIOX serves as the umbrella brand for multiple independent projects created by its developer. Its projects include games, AI applications, websites, experimental software, and creative works based on original characters and fictional worlds.\n\nThe studio's activities combine game development, programming, digital creativity, artificial intelligence, and worldbuilding.\n\n# Projects\n\n## MrBon Universe\n\nThe MrBon universe is an original fictional world featuring MrBon and numerous other characters, creatures, entities, and events. The universe includes different forms and variations of MrBon, powerful cosmic entities, fictional environments, and an expanding mythology.\n\n## BonSquad\n\nBonSquad is a Roblox game project inspired by party-style multiplayer games. It features interactive gameplay mechanics, player combat, grabbing, punching, bombs, movement systems, and planned game modes.\n\n## MrBonAI\n\nMrBonAI is an artificial intelligence web application developed as part of the MrBonSTUDIOX ecosystem. It integrates Google's Gemini AI and uses a custom backend powered by Cloudflare Workers, with Supabase services for authentication and backend functionality.\n\n## MrBonVirus\n\nMrBonVirus is an experimental horror-themed software project intended to simulate a fictional computer-virus experience. The project is designed as entertainment and a fictional simulation rather than software intended to damage real devices.\n\n## Other projects\n\nMrBonSTUDIOX also develops experimental websites, APIs, digital tools, creative concepts, and other independent projects.\n\n# Development\n\nThe projects associated with MrBonSTUDIOX are developed independently and may change, expand, or receive new features over time. The studio's work includes experimentation with different technologies, platforms, programming systems, and creative concepts.\n\n# Identity\n\nMrBonSTUDIOX represents the developer's creative identity across multiple platforms and projects. It is associated with the MrBon name, original fictional characters, digital development, and independent creative work.",
+      "image": "https://wikipediabon.com/Character/mrbon-studiox.png",
+      "url": "https://wikipediabon.com/characters/mrbon-studiox/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-galaxy",
+      "name": "MrBon Galaxy",
+      "aliases": "",
+      "rarity": "BonULTRA",
+      "description": "A galactic bear who lives everywhere. His ability is so powerful that he cannot be defeated, and he can also meet SMBB whenever he wants.",
+      "image": "https://wikipediabon.com/Character/mrbon-galaxy.png",
+      "url": "https://wikipediabon.com/characters/mrbon-galaxy/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-toxic",
+      "name": "MrBon Toxic",
+      "aliases": "",
+      "rarity": "Legendary",
+      "description": "MrBon Toxic is a toxic variant of MrBon, known for his poisonous attacks and glowing appearance. He uses toxic poison to damage opponents over time and leaves a distinctive visual effect on anyone he hits.\n\n# Abilities and Characteristics\n\n- Toxic Punch: When MrBon Toxic hits an opponent, the attack inflicts an additional 5 damage from toxic poison over 3 seconds.\n- Poison Effect: After being hit, the affected player begins to glow slightly, indicating that they have been infected by the toxic poison.\n- Toxic Glow: MrBon Toxic himself has a beautiful, noticeable glow that gives him a unique and visually striking appearance.\n\n# Special Effects\n\nMrBon Toxic's glowing appearance and the subtle glow applied to affected players make his toxic abilities easy to recognize during gameplay.\n\nHis combination of poisonous attacks, damage over time, and glowing visual effects makes him a distinctive and dangerous variant of MrBon.",
+      "image": "https://wikipediabon.com/Character/MrBon-Toxic.png",
+      "url": "https://wikipediabon.com/characters/mrbon-toxic/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-plushie",
+      "name": "MrBon Plushie",
+      "aliases": "",
+      "rarity": "Super Rare",
+      "description": "MrBon Plushie is an unusual teddy bear sewn together from different pieces of old fabric.\n\nDespite his strange appearance, he is very kind and loves to hug. But don't underestimate him! Something unusual is hidden inside this little plush bear.\n\n# Ability\n\nWhen his health gets low (for example, 20/100), a protection appears and he automatically starts stitching himself up for up to 1 minute.",
+      "image": "https://wikipediabon.com/Character/mrbon-plushie.png",
+      "url": "https://wikipediabon.com/characters/mrbon-plushie/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-cartoon-bon",
+      "name": "Cartoon Bon",
+      "aliases": "",
+      "rarity": "Super Rare",
+      "description": "Cartoon Bon is a cartoon-style version of MrBon. He is a funny, entertaining, and playful bear known for his humorous animations, dancing, and exaggerated movements.\n\nUnlike other MrBon variants, Cartoon Bon focuses more on entertainment and comedy than combat.\n\n# Abilities and Characteristics\n\n- Running Speed: Cartoon Bon has a running speed of approximately 5%, making him one of the slowest characters.\n- Jumping Ability: His jumping power is approximately 5%, giving him very limited jumping ability.\n- Attack Damage: His attack damage is approximately 5%, making his attacks relatively weak.\n- Funny Animations: Cartoon Bon features several interesting and humorous animations that make his movements entertaining.\n- Dancing: One of his most recognizable characteristics is his ability to dance. He can perform funny dance animations that make other players laugh.\n\n# Personality and Appearance\n\nCartoon Bon has a funny cartoon-like personality. He enjoys dancing, making silly movements, and entertaining others.\n\nHis animations are designed to give him a humorous personality and make him stand out from other MrBon characters.\n\n# Gameplay\n\nCartoon Bon is not designed to be a powerful fighter. His low running speed, jumping ability, and attack damage make him more suitable for fun gameplay and entertainment.\n\nHis main purpose is to bring laughter and comedy into the MrBon universe.",
+      "image": "https://wikipediabon.com/Character/Cartoon-Bon.png",
+      "url": "https://wikipediabon.com/characters/cartoon-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-bonsquad",
+      "name": "BonSquad",
+      "aliases": "",
+      "rarity": "BonMax",
+      "description": "BonSquad is a special playable character based on MrBon, introduced into the world of BombSquad. After joining the game, MrBon became known as BonSquad.\n\n# Gameplay and Abilities\n\nBombSquad is a popular multiplayer game featuring realistic physics and interactive gameplay. Players can punch, jump, grab other players, pick up bombs, and compete in different game modes.\n\nBut what makes BonSquad special?\n\nBonSquad has his own unique abilities:\n\n- Bomb Throwing: BonSquad can throw bombs at opponents.\n- Long Reach: His unusually long body and reach make it easier for him to catch other players.\n- Movement: His movement speed is balanced at approximately 10% of his normal speed, making him a different kind of character to play.\n- Special Visual Effect: A small white-and-blue visual effect may be added to make BonSquad more recognizable.\n\n# Possible BombSquad × BonSquad Collaboration\n\nA possible collaboration between Eric Froemling, the creator of BombSquad, and the MrBon universe could introduce BonSquad as a free playable character.\n\nThe proposed event could work like this:\n\n1. Eric Froemling creates a special mini-event in BombSquad.\n2. Players participate in a challenge and earn 3,000 points.\n3. Players must also win the challenge.\n4. Successful players receive a special promotional code.\n5. Players enter the code in the game to unlock BonSquad for free.\n\nPromotional Code Rules:\n\n- Each code is intended for the player who earned it.\n- Players should not share their promotional codes.\n- If a code is shared or lost, the player may have to complete the challenge again.\n- The promotional event would remain available for only two days.\n\n# Collaboration Status\n\nThis collaboration is currently only a proposal.\n\nThere is no official confirmation that Eric Froemling has accepted the collaboration or that BonSquad will officially appear in BombSquad.\n\nThe goal of this proposal is to introduce MrBon to more players, support the popularity of BombSquad, and create an exciting experience for both communities.",
+      "image": "https://wikipediabon.com/Character/BonSquad.png",
+      "url": "https://wikipediabon.com/characters/bonsquad/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-bee",
+      "name": "MrBon Bee",
+      "aliases": "",
+      "rarity": "Epic",
+      "description": "MrBon Bee is a bee-themed variant of MrBon. He has special flying abilities, can slow down opponents with his attacks, and collects rewards by interacting with flowers.\n\n# Abilities and Characteristics\n\n- Flight Ability: MrBon Bee can fly for up to 15 seconds before his flight ability expires.\n- Reduced Movement Speed: His movement speed is reduced by 20%, making him slower than standard MrBon.\n- Stinging Attack: When MrBon Bee hits another player, their movement speed is reduced by 20%, making it harder for them to escape.\n- Flower Collection: When MrBon Bee touches a flower, he receives a reward of 50 coins.\n\n# Special Features\n\nMrBon Bee combines flight, opponent-slowing attacks, and flower collection. His ability to collect coins from flowers gives players an additional reason to explore the environment.\n\n# Gameplay Strategy\n\nPlayers can use MrBon Bee's flight ability to reach different areas, collect flowers for coins, and slow down opponents with his attacks.\n\nHowever, his reduced movement speed and limited 15-second flight duration require careful use of his abilities.",
+      "image": "https://wikipediabon.com/Character/mrbon-bee.png",
+      "url": "https://wikipediabon.com/characters/mrbon-bee/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-black-hole-bon",
+      "name": "Black Hole Bon",
+      "aliases": "",
+      "rarity": "Legendary",
+      "description": "A black entity that can slow down all players and begins to slowly devour them.",
+      "image": "https://wikipediabon.com/Character/black-hole-bon.png",
+      "url": "https://wikipediabon.com/characters/black-hole-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-ghost",
+      "name": "MrBon Ghost",
+      "aliases": "",
+      "rarity": "Secret",
+      "description": "Allows him to pass through walls and to control a player for 20 seconds.",
+      "image": "https://wikipediabon.com/Character/mrbon-ghost.png",
+      "url": "https://wikipediabon.com/characters/mrbon-ghost/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-skateboard-bon",
+      "name": "Skateboard Bon",
+      "aliases": "",
+      "rarity": "Legendary",
+      "description": "Skateboard Bon is the silliest character in the game. At school he constantly gets bad grades and doesn't like studying at all.\n\nBut he is a real street kid! He loves skateboarding and listening to rock music. When he was 16 years old, he got especially into Rock Star.\n\n# Ability: Skate Rush\n\nSkateboard Bon takes out his skateboard and starts skating fast.\n\n- Speed increases by 20%.\n- If he crashes into another player at high speed, he deals damage to them.\n- On a hit, the opponent temporarily loses 20% of their vision.\n\n# Main Feature\n\nHe may be a failing student at school, but on a skateboard he is a true master!",
+      "image": "https://wikipediabon.com/Character/skateboard-bon.png",
+      "url": "https://wikipediabon.com/characters/skateboard-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-boxing-bon",
+      "name": "Boxing Bon",
+      "aliases": "",
+      "rarity": "Legendary",
+      "description": "Boxing Bon trained every day to become even stronger. He constantly took part in fights and competitions, defeated his opponents and gradually became a real champion.\n\nHe lives in a cold and lonely place in Dagestan. Despite the loneliness and harsh conditions, he never gives up and keeps training.\n\n# Ability: Spinning Power\n\nBoxing Bon starts spinning quickly, building up energy for a powerful punch.\n\n- Punch power increases by 50%.\n- He becomes much harder to defeat.\n- After charging, he delivers a crushing blow to the opponent.",
+      "image": "https://wikipediabon.com/Character/boxing-bon.png",
+      "url": "https://wikipediabon.com/characters/boxing-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-spooky-bon",
+      "name": "Spooky Bon",
+      "aliases": "",
+      "rarity": "Legendary",
+      "description": "Appears in stores every October.\n\n# Ability\n\nHe stretches his arm out powerfully and deals up to 40% damage at most.",
+      "image": "https://wikipediabon.com/Character/spooky-bon.png",
+      "url": "https://wikipediabon.com/characters/spooky-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-festive-bon",
+      "name": "Festive Bon",
+      "aliases": "",
+      "rarity": "Mythic",
+      "description": "Appears in stores every December.\n\n# Ability\n\nHe can freeze a player for 7 seconds and can throw snowballs.",
+      "image": "https://wikipediabon.com/Character/festive-bon.png",
+      "url": "https://wikipediabon.com/characters/festive-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-shadow",
+      "name": "MrBon Shadow",
+      "aliases": "",
+      "rarity": "Secret",
+      "description": "He can easily hear a player's heartbeat. He can also teleport to any place, and he runs fast.",
+      "image": "https://wikipediabon.com/Character/mrbon-shadow.png",
+      "url": "https://wikipediabon.com/characters/mrbon-shadow/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-void",
+      "name": "MrBon Void",
+      "aliases": "",
+      "rarity": "BonULTRA",
+      "description": "MrBon Void is an extremely rare and dangerous entity from the MrBon universe. He represents a catastrophic force associated with destruction, darkness, and immense power. His appearance signals the beginning of a major disaster.\n\nMrBon Void is not an ordinary character. Players cannot summon him normally. He requires a special summoning ritual involving mysterious cubes and a real skull.\n\n# Appearance\n\nMrBon Void has a dark, skeletal bear-like head with glowing purple eyes, a cracked skull, and a frightening mouth filled with sharp teeth.\n\nHis body is extremely unusual, featuring long arms, claw-like hands, and a dark, shadow-like lower body. A glowing purple symbol is visible on his chest.\n\nHis entire appearance is surrounded by a dark and mysterious atmosphere.\n\n# Summoning Ritual\n\nMrBon Void cannot be summoned using ordinary methods. Players must perform a special ritual:\n\n1. Find the required mysterious cubes.\n2. Place a real skull head in the designated location.\n3. Activate the special summoning process.\n4. Powerful lightning begins striking the area.\n5. Thick smoke appears around the ritual location.\n6. After the lightning and smoke, MrBon Void finally appears.\n\nHis arrival marks the beginning of a catastrophic event.\n\n# Abilities and Powers\n\n- Chain Capture: When a player gets close to MrBon Void, he can immediately use mysterious chains to capture them.\n- Chain Damage: After capturing a player, MrBon Void inflicts damage using his chains.\n- Destructive Power: MrBon Void possesses enormous power and is associated with catastrophic destruction.\n- Summoning Power: His appearance requires a special ritual involving cubes, a skull, lightning, and smoke.\n- Unbeatable Entity: MrBon Void cannot be defeated by ordinary players. He is considered an unbeatable entity.\n\n# MrBon HeadVoid – His Assistant\n\nMrBon HeadVoid is the mysterious assistant of MrBon Void. He has a large purple bear-like head with glowing purple eyes and an enormous mouth filled with sharp, jagged teeth.\n\nUnlike MrBon Void, MrBon HeadVoid appears primarily as a giant floating head.\n\n## Abilities\n\n- Head Attack: MrBon HeadVoid can attack players using his enormous head.\n- Combined Attack: MrBon Void can summon or work together with MrBon HeadVoid to attack players.\n- Support: MrBon HeadVoid assists MrBon Void during encounters and makes the situation even more dangerous.\n\n# Combined Power\n\nWhen MrBon Void and MrBon HeadVoid fight together, they become an extremely dangerous combination.\n\nMrBon Void uses his chains to capture nearby players, while MrBon HeadVoid assists with additional attacks.\n\nTheir combined presence makes escaping extremely difficult.\n\n# Rarity and Difficulty\n\nMrBon Void is one of the rarest and most dangerous entities in the MrBon universe.\n\n- Rarity: Extremely rare.\n- Summoning: Requires a special ritual.\n- Difficulty: Extremely dangerous.\n- Can be defeated: No.\n\nMrBon Void is not designed to be an ordinary opponent. His appearance represents a catastrophic event that players are not expected to survive.",
+      "image": "https://wikipediabon.com/Character/mrbon-void.png",
+      "url": "https://wikipediabon.com/characters/mrbon-void/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mini-bon",
+      "name": "Mini Bon",
+      "aliases": "",
+      "rarity": "Super Rare",
+      "description": "A small, cute and friendly bear cub who deals very little damage. However, he can run fast, with 40% speed.",
+      "image": "https://wikipediabon.com/Character/mini-bon.png",
+      "url": "https://wikipediabon.com/characters/mini-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-bon-saw",
+      "name": "Bon Saw",
+      "aliases": "",
+      "rarity": "Secret",
+      "description": "Bon Saw is a terrifying, heavily wounded form of the bear from the MrBon universe. His body is covered in numerous wounds, bloody stains and bandages. He wears dark clothing, and heavy metal chains are draped across his body.\n\nInstead of an ordinary weapon, Bon Saw uses a huge circular saw and a knife. His wide, creepy smile with many sharp teeth makes him even scarier.\n\n# Features\n\n- Vision: partially blind. The chance of complete blindness is 40%.\n- Size: about twice as large as an ordinary MrBon.\n- Weapons: circular saw and knife.\n- Appearance: heavily wounded body, bandages, blood and metal chains.\n\nBon Saw is one of the most terrifying forms of the bear in the MrBon universe.",
+      "image": "https://wikipediabon.com/Character/bon-saw.png",
+      "url": "https://wikipediabon.com/characters/bon-saw/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-chef-bon",
+      "name": "Chef Bon",
+      "aliases": "",
+      "rarity": "Secret",
+      "description": "Chef Bon is a terrifying chef who works in the kitchen. Unlike an ordinary chef, he has two powerful chainsaws instead of normal hands.\n\nHis main purpose is to prepare and deliver orders to customers as quickly as possible. However, behind his chef uniform hides a very dangerous and aggressive creature.\n\nChef Bon is extremely fast and powerful, making him a serious threat to anyone who gets in his way.\n\n# Abilities\n\n## 1. Super Speed\n\n- Chef Bon can run 40% faster than normal.\n- He uses his incredible speed to deliver customer orders quickly.\n\n## 2. Insanity Mode\n\n- When Chef Bon goes insane, his speed increases to 70%.\n- His behaviour becomes even more aggressive and unpredictable.\n- He becomes much more dangerous.\n\n## 3. Double Chainsaws\n\n- Chef Bon has two chainsaws attached to his arms.\n- He can use them as deadly weapons.\n\n# Personality\n\nNormally focused on delivering orders, but when he becomes insane, he turns into a terrifying and uncontrollable monster.",
+      "image": "https://wikipediabon.com/Character/chef-bon.png",
+      "url": "https://wikipediabon.com/characters/chef-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-robon",
+      "name": "Robon Phase 1 and 1.5",
+      "aliases": "Robon Phase 1 Phase 1.5 Phase 2 Phase 3",
+      "rarity": "Secret",
+      "description": "",
+      "image": "https://wikipediabon.com/Character/robon-phase-1-5.png",
+      "url": "https://wikipediabon.com/characters/robon-phase-1-and-1-5/",
+      "variants_or_phases": [
+        {
+          "t": "Phase 1",
+          "n": "Robon Phase 1",
+          "d": "@robon.txt?v=1"
+        },
+        {
+          "t": "Phase 1.5",
+          "n": "Robon Phase 1.5",
+          "d": "@robon.txt?v=1"
+        },
+        {
+          "t": "Phase 2",
+          "n": "Robon Phase 2",
+          "d": "Information not found"
+        },
+        {
+          "t": "Phase 3",
+          "n": "Robon Phase 3",
+          "d": "Information not found"
+        }
+      ]
+    },
+    {
+      "id": "b-mrbon-glitch",
+      "name": "MrBon Glitch",
+      "aliases": "",
+      "rarity": "BonMax",
+      "description": "MrBon Glitch is an extremely powerful glitch that can infect almost any items, players and other objects.\n\nIts presence can cause severe lag, dropping the game's performance to at least 20 FPS.\n\nOn very weak devices the consequences can be even more serious: the game may freeze, crash or close automatically.",
+      "image": "https://wikipediabon.com/Character/mrbon-glitch.png",
+      "url": "https://wikipediabon.com/characters/mrbon-glitch/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-clock-bon",
+      "name": "Clock Bon",
+      "aliases": "",
+      "rarity": "Mythic",
+      "description": "# Ability: Time Stop\n\nClock Bon can stop time across the entire map for 10 seconds. During this time, everything on the map is frozen.\n\nCooldown: 40 seconds.",
+      "image": "https://wikipediabon.com/Character/clock-bon.png",
+      "url": "https://wikipediabon.com/characters/clock-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-plant-bon",
+      "name": "Plant Bin",
+      "aliases": "",
+      "rarity": "Mythic",
+      "description": "Plant Bin carries an enormous Venus flytrap plant in his hand.\n\nThe plant has long, toxic parts that can attack enemies.\n\n# Ability: Toxic Bite\n\nPlant Bin attacks with his giant Venus flytrap, dealing 40% damage.\n\nThe poison continues damaging the target for 10 seconds.\n\nPoison Damage: -3 HP per second for 10 seconds.",
+      "image": "https://wikipediabon.com/Character/plant-bon.png",
+      "url": "https://wikipediabon.com/characters/plant-bin/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-star",
+      "name": "MrBon Star",
+      "aliases": "",
+      "rarity": "Developer",
+      "description": "MrBon Star is an exclusive character that can only be obtained using a special promo code. The promo code is available to players who have paid $20.\n\n# Ability: Falling Star\n\nMrBon Star summons a beautiful falling star that crashes down and deals massive damage.\n\nDamage: 40%, 50%, or 75%.\n\nThe ability also creates a beautiful star effect.",
+      "image": "https://wikipediabon.com/Character/mrbon-star.png",
+      "url": "https://wikipediabon.com/characters/mrbon-star/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-general-bon",
+      "name": "General Bon",
+      "aliases": "",
+      "rarity": "BonMax",
+      "description": "General Bon is a metallic robot with powerful energy weapons and high-tech abilities.\n\n# Appearance\n\nGeneral Bon has a metallic body, glowing goggles and sharp teeth. In his hands are special pistols that can fire not ordinary bullets, but powerful laser charges. In the center of his chest is a round energy reactor containing enormous energy.\n\n# Abilities\n\n## ESP Vision (See through walls)\n\nGeneral Bon can see opponents even through walls thanks to a special scanning system. This allows him to easily detect and find hidden enemies.\n\nAbility cooldown: 40 seconds.",
+      "image": "https://wikipediabon.com/Character/general-bon.png",
+      "url": "https://wikipediabon.com/characters/general-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-disco-bon",
+      "name": "Disco Bon",
+      "aliases": "",
+      "rarity": "BonMax",
+      "description": "# Personality\n\n\"Time to have fun! Let's fill everything with bright colors, flashing lights, and music. It's time to dance!\"\n\n# Ability: Disco Dance\n\nDisco Bon has two ways to make opponents dance:\n\n- Disco Ball: He throws a disco ball that forces enemies to dance for 15 seconds. During this time, they cannot attack or use abilities. They can only walk and jump.\n- Disco Aura: When an enemy gets close to Disco Bon, the same dancing effect activates for 10 seconds. During this time, enemies cannot attack or use abilities. They can only walk and jump.",
+      "image": "https://wikipediabon.com/Character/disco-bon-red.png",
+      "url": "https://wikipediabon.com/characters/disco-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-blood-panda-bon",
+      "name": "Blood Panda Bon",
+      "aliases": "",
+      "rarity": "Secret",
+      "description": "Unknown.",
+      "image": "https://wikipediabon.com/Character/blood-panda-bon.png",
+      "url": "https://wikipediabon.com/characters/blood-panda-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-slayer-bon",
+      "name": "Slayer Bon",
+      "aliases": "",
+      "rarity": "Secret",
+      "description": "Unknown.",
+      "image": "https://wikipediabon.com/Character/slayer-bon.png",
+      "url": "https://wikipediabon.com/characters/slayer-bon/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-missbin",
+      "name": "MissBin",
+      "aliases": "",
+      "rarity": "Original",
+      "description": "MissBin is a character from the MrBon universe and MrBon's wife.\n\nShe has brown fur, round ears, big black eyes with eyelashes and a friendly smile. She wears a purple scarf around her neck.\n\nMissBin has a cute and recognizable look. She is part of MrBon's life and holds a special place in his story.\n\n- Relationship: MrBon's wife.\n- Abilities: none.",
+      "image": "https://wikipediabon.com/Character/missbin.png",
+      "url": "https://wikipediabon.com/characters/missbin/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-mrbon-skeleton",
+      "name": "MrBon Skeleton",
+      "aliases": "",
+      "rarity": "Super Rare",
+      "description": "An ordinary skeleton.",
+      "image": "https://wikipediabon.com/Character/mrbon-skeleton.png",
+      "url": "https://wikipediabon.com/characters/mrbon-skeleton/",
+      "variants_or_phases": []
+    },
+    {
+      "id": "b-project-bon",
+      "name": "Project Bon",
+      "aliases": "",
+      "rarity": "Legendary",
+      "description": "Unknown Project.",
+      "image": "https://wikipediabon.com/Character/project-bon.png",
+      "url": "https://wikipediabon.com/characters/project-bon/",
+      "variants_or_phases": []
+    }
+  ]
+}
