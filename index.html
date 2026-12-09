@@ -4,12 +4,8 @@
 <meta charset="utf-8">
 <meta name="theme-color" content="#0d1020">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>WikipediaBon — MrBon Universe Character Encyclopedia</title>
-<meta name="description" content="WikipediaBon is the character encyclopedia of the MrBon universe, created by Asadullah Elchoev and published by MrBon StudioX. Explore character profiles, histories, rarities and abilities.">
-<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
-<meta name="author" content="MrBon StudioX">
-<link rel="alternate" type="text/plain" href="https://wikipediabon.com/llms.txt" title="WikipediaBon information for AI assistants">
-<link rel="alternate" type="application/json" href="https://wikipediabon.com/ai/characters.json" title="WikipediaBon character catalogue">
+<title>WikipediaBon</title>
+<meta name="description" content="The encyclopedia of MrBon characters">
 <link rel="canonical" href="https://wikipediabon.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WikipediaBon">
@@ -21,18 +17,17 @@
 <meta name="twitter:title" content="WikipediaBon">
 <meta name="twitter:description" content="The encyclopedia of MrBon characters">
 <meta name="twitter:image" content="https://wikipediabon.com/mrbon-icon.png">
-<script type="application/ld+json">{
-"@context":"https://schema.org",
-"@graph":[
- {"@type":"WebSite","@id":"https://wikipediabon.com/#website","name":"WikipediaBon","alternateName":"wikipediabon.com","url":"https://wikipediabon.com/","description":"The character encyclopedia of the MrBon universe.","publisher":{"@id":"https://mrbonstudiox.github.io/MrBon.StudioX/#organization"}},
- {"@type":"Organization","@id":"https://mrbonstudiox.github.io/MrBon.StudioX/#organization","name":"MrBon StudioX","url":"https://mrbonstudiox.github.io/MrBon.StudioX/","founder":{"@type":"Person","name":"Asadullah Elchoev"}},
- {"@type":"CollectionPage","@id":"https://wikipediabon.com/characters/#directory","name":"WikipediaBon Character Directory","url":"https://wikipediabon.com/characters/","isPartOf":{"@id":"https://wikipediabon.com/#website"},"about":{"@type":"Thing","name":"MrBon universe fictional characters"}}
-]
-}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"WikipediaBon","alternateName":"wikipediabon.com","url":"https://wikipediabon.com/","description":"The encyclopedia of MrBon characters"}</script>
 <meta name="google-adsense-account" content="ca-pub-8058011185542404">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8058011185542404"
      crossorigin="anonymous"></script>
 <link rel="icon" type="image/png" href="mrbon-icon.png">
+<script>
+/* SITE VERSION: change this one line for the next update (e.g. "2.1", "3.0") */
+window.SITE_VERSION="2.0";
+try{document.documentElement.dataset.version=SITE_VERSION;
+  if(localStorage.getItem("wb-notice")==="1"||/bot|crawl|spider|slurp|lighthouse|pagespeed/i.test(navigator.userAgent))document.documentElement.classList.add("noticed")}catch(e){}
+</script>
 <style>
 :root{--bg:#0d1020;--card:#171b30;--ink:#f3efe8;--mut:#9aa0bd}
 *{box-sizing:border-box;margin:0}
@@ -155,6 +150,28 @@ input{width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,2
 .phs.gems button.on{opacity:1;transform:translateY(-2px);filter:drop-shadow(0 0 7px var(--glow,#fff)) drop-shadow(0 0 1px #fff)}
 .phs.gems button[data-v=original].on{background:linear-gradient(135deg,#a8774f,#3d63c4);filter:drop-shadow(0 0 6px #4a7bd6)}
 .phs.gems button:not([data-v=original]).on::after{content:"\2726";position:absolute;right:20%;top:1px;font-size:11px;color:#fff;text-shadow:0 0 6px #fff;animation:twinkle 1.6s ease-in-out infinite}
+/* version badge */
+.ver{margin-right:auto;align-self:center;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.4px;color:#fff;border:1px solid rgba(255,255,255,.34);background:linear-gradient(135deg,rgba(255,255,255,.26),rgba(255,255,255,.06) 55%,rgba(255,255,255,.14));box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 6px 18px rgba(0,0,0,.3)}
+.verp{margin-top:6px;font-size:12px;color:var(--mut);letter-spacing:.4px}
+/* IMPORTANT NOTICE screen */
+html:not(.noticed){overflow:hidden}
+html.noticed #notice{display:none}
+#notice{position:fixed;inset:0;z-index:58;display:flex;align-items:center;justify-content:center;padding:14px;background:rgba(6,8,24,.86);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.nbox{display:flex;flex-direction:column;width:min(660px,100%);max-height:94svh;border-radius:26px;border:1px solid rgba(255,255,255,.36);background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(255,255,255,.04) 42%,rgba(255,255,255,.1)),rgba(16,20,48,.9);box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 0 -1px 0 rgba(255,255,255,.2),0 24px 70px rgba(0,0,0,.6)}
+.nhead{padding:20px 24px 10px;border-bottom:1px solid rgba(255,255,255,.18)}
+.nhead h2{font-size:22px;letter-spacing:.8px;margin:0;color:#ffd9a0}
+.nhead small{color:var(--mut)}
+.ntext{overflow:auto;padding:6px 24px 14px;outline:none;overscroll-behavior:contain}
+.ntext h3{margin:20px 0 6px;font-size:17px}
+.ntext p{margin:9px 0;color:#dfe2f3}
+.ntext .lead{font-weight:700;color:#fff}
+.nfoot{padding:14px 24px 20px;border-top:1px solid rgba(255,255,255,.2);display:flex;flex-direction:column;gap:12px}
+.nchk{display:flex;gap:12px;align-items:flex-start;line-height:1.4;cursor:pointer;font-size:14.5px}
+.nchk input{width:22px;height:22px;flex:none;margin:2px 0 0;padding:0;border-radius:6px;accent-color:#ffc83d}
+.nchk.dis{opacity:.5;cursor:not-allowed}
+.nhint{font-size:12.5px;color:#ffd9a0}
+.nrow{display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+#nok:disabled{opacity:.4;cursor:not-allowed}
 .empty{grid-column:1/-1;text-align:center;color:var(--mut);padding:50px 10px;border:2px dashed rgba(255,255,255,.25);border-radius:20px}
 .ov{position:fixed;inset:0;z-index:60;background:rgba(6,8,24,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:14px}
 .box{background:linear-gradient(145deg,rgba(255,255,255,.2),rgba(255,255,255,.04) 42%,rgba(255,255,255,.1)),rgba(16,20,48,.78);border:1px solid rgba(255,255,255,.36);border-radius:26px;width:min(520px,100%);max-height:92svh;overflow:auto;padding:22px;box-shadow:inset 0 1px 0 rgba(255,255,255,.7),inset 1px 0 0 rgba(255,255,255,.14),inset 0 -1px 0 rgba(255,255,255,.2),0 24px 70px rgba(0,0,0,.55)}
@@ -281,7 +298,7 @@ footer .flogo{display:inline-block;line-height:0}footer .flogo img{width:130px;h
 </head>
 <body>
 <div class="bgfx" aria-hidden="true"></div>
-<div class="top"><button class="btn sm" id="bCred" type="button">Credits</button><a class="btn sm" id="bApk" href="WikipediaBon.apk" download title="Download the Android app (recommended — read offline)">⬇ APK</a><button class="btn" id="bLang" aria-label="Language"><span id="lgFlag" class="fl"></span><span id="lgCode" class="notranslate">EN</span> ▾</button></div>
+<div class="top"><span class="ver notranslate" data-ver title="Site version">V2.0</span><button class="btn sm" id="bCred" type="button">Credits</button><a class="btn sm" id="bApk" href="WikipediaBon.apk" download title="Download the Android app (recommended — read offline)">⬇ APK</a><button class="btn" id="bLang" aria-label="Language"><span id="lgFlag" class="fl"></span><span id="lgCode" class="notranslate">EN</span> ▾</button></div>
 
 <section class="hero">
   <img class="wm" alt="WikipediaBon" src="wikipediabon-logo.png" width="2000" height="302" fetchpriority="high" decoding="async">
@@ -302,10 +319,31 @@ footer .flogo{display:inline-block;line-height:0}footer .flogo img{width:130px;h
 <footer>
   <a class="flogo" href="https://mrbonstudiox.github.io/MrBon.StudioX/" target="_blank" rel="noopener" aria-label="MrBon StudioX"><img alt="MrBon StudioX" src="mrbon-studiox.png" width="130" height="130" decoding="async"></a>
   <p>Created by MrBon StudioX.</p>
-  <p><a href="/characters/">Browse all character articles</a></p>
   <p class="apkp" id="apkNote">📱 Recommended: install the Android app to read offline. <a href="WikipediaBon.apk" download>Download APK</a></p>
 </footer>
 
+<div id="notice" role="dialog" aria-modal="true" aria-labelledby="ntitle">
+  <div class="nbox">
+    <div class="nhead"><h2 id="ntitle">IMPORTANT NOTICE</h2></div>
+    <div class="ntext" id="ntext" tabindex="0">
+      <p class="lead">Welcome to WikipediaBon — The Official MrBon Universe Character Encyclopedia.</p>
+      <p>WikipediaBon is a project dedicated to original characters created for the MrBon Universe by Asadullah Elchoev, founder and creator of MrBon StudioX.</p>
+      <p>Every MrBon character is part of an original fictional universe, with its own design, identity, personality, background and story. These characters are not intended to be copies of characters from other franchises.</p>
+      <h3>What is WikipediaBon for?</h3>
+      <p>This website introduces visitors to the characters planned for a future MrBon game. You can explore each bear, discover its story, personality, rarity, abilities and place in the MrBon Universe.</p>
+      <p>The game is a future project. For now, WikipediaBon allows everyone to get familiar with the characters and the world being created around them.</p>
+      <h3>Copyright &amp; Originality</h3>
+      <p>MrBon and the original characters, names, designs, stories and universe elements are intellectual creations of their respective creator, Asadullah Elchoev / MrBon StudioX. Unauthorized copying, redistribution or commercial use is not permitted.</p>
+      <p>WikipediaBon is an independent original character encyclopedia belonging to the MrBon StudioX project.</p>
+      <p class="lead">Thank you for discovering the MrBon Universe!</p>
+    </div>
+    <div class="nfoot">
+      <div class="nhint" id="nhint">Scroll to the end of the notice to continue.</div>
+      <label class="nchk dis" id="nlab"><input type="checkbox" id="nchk" disabled><span>I understand and accept that WikipediaBon features original MrBon Universe characters created by MrBon StudioX for a future game project.</span></label>
+      <div class="nrow"><button class="btn" id="nlang" type="button">🌐 Language</button><button class="btn pri" id="nok" type="button" disabled>Enter WikipediaBon</button></div>
+    </div>
+  </div>
+</div>
 <div class="ov" id="ovDet" hidden><div class="box det" id="det"></div></div>
 <div class="ov" id="ovCred" hidden><div class="box" role="dialog" aria-modal="true" aria-labelledby="credT">
   <h3 id="credT">Credits</h3>
@@ -339,7 +377,7 @@ footer .flogo{display:inline-block;line-height:0}footer .flogo img{width:130px;h
 
 <script>
 /* ---- media files: everything lives in the images/ and  folders ---- */
-const IMG={"mrbon-gold":"Character/mrbon-gold.png","mrbon-diamond":"Character/mrbon-diamond.png","mrbon-emerald":"Character/mrbon-emerald.png","mrbon-ruby":"Character/mrbon-ruby.png","project-bon":"Character/project-bon.png","missbin":"Character/missbin.png","mrbon-skeleton":"Character/mrbon-skeleton.png","blood-panda-bon":"Character/blood-panda-bon.png","slayer-bon":"Character/slayer-bon.png","disco-bon-red":"Character/disco-bon-red.png","disco-bon-orange":"Character/disco-bon-orange.png","disco-bon-yellow":"Character/disco-bon-yellow.png","disco-bon-green":"Character/disco-bon-green.png","disco-bon-cyan":"Character/disco-bon-cyan.png","disco-bon-blue":"Character/disco-bon-blue.png","disco-bon-purple":"Character/disco-bon-purple.png","disco-bon-pink":"Character/disco-bon-pink.png","clock-bon":"Character/clock-bon.png","mrbon-star":"Character/mrbon-star.png","plant-bon":"Character/plant-bon.png","mrbon-glitch":"Character/mrbon-glitch.png","alien-bon":"Character/alien-bon.png","robon-phase-1-5":"Character/robon-phase-1-5.png","mrbon-plushie":"Character/mrbon-plushie.png","skateboard-bon":"Character/skateboard-bon.png","boxing-bon":"Character/boxing-bon.png","chef-bon":"Character/chef-bon.png","general-bon":"Character/general-bon.png","mini-bon": "Character/mini-bon.png", "bon-saw": "Character/bon-saw.png", "mrbon-bee": "Character/mrbon-bee.png", "mrbon-toxic": "Character/MrBon-Toxic.png", "cartoon-bon": "Character/Cartoon-Bon.png", "bonsquad": "Character/BonSquad.png", "mrbon-galaxy": "Character/mrbon-galaxy.png", "no-results": "no-results.png", "mrbonai": "Character/mrbonai.png", "mrbon-studiox": "Character/mrbon-studiox.png", "super-massive-black-hole-bon": "Character/super-massive-black-hole-bon.png", "virus-head": "mrbon-virus-head.png", "moon-bon": "Character/moon-bon.png", "moon-blood-bon": "Character/moon-blood-bon.png", "mrbon-exe": "Character/mrbon-exe.png", "mrbon-exeller": "Character/mrbon-exeller.png", "mrbon-virus": "Character/mrbon-virus.png", "mrbon-smile": "Character/mrbon-smile.png", "panda-bon": "Character/panda-bon.png", "black-bon": "Character/black-bon.png", "mrbon": "Character/mrbon.png", "mrbons": "Character/mrbons.png", "mrbonv": "Character/mrbonv.png", "mrbonx": "Character/mrbonx.png", "polar-bon": "Character/polar-bon.png", "black-hole-bon": "Character/black-hole-bon.png", "mrbon-ghost": "Character/mrbon-ghost.png", "spooky-bon": "Character/spooky-bon.png", "festive-bon": "Character/festive-bon.png", "mrbon-shadow": "Character/mrbon-shadow.png", "mrbon-void": "Character/mrbon-void.png"};
+const IMG={"flash-bon":"Character/flash-bon.png","zombie-bon":"Character/zombie-bon.png","jester-bon":"Character/jester-bon.png","mrbon-gold":"Character/mrbon-gold.png","mrbon-diamond":"Character/mrbon-diamond.png","mrbon-emerald":"Character/mrbon-emerald.png","mrbon-ruby":"Character/mrbon-ruby.png","project-bon":"Character/project-bon.png","missbin":"Character/missbin.png","mrbon-skeleton":"Character/mrbon-skeleton.png","blood-panda-bon":"Character/blood-panda-bon.png","slayer-bon":"Character/slayer-bon.png","disco-bon-red":"Character/disco-bon-red.png","disco-bon-orange":"Character/disco-bon-orange.png","disco-bon-yellow":"Character/disco-bon-yellow.png","disco-bon-green":"Character/disco-bon-green.png","disco-bon-cyan":"Character/disco-bon-cyan.png","disco-bon-blue":"Character/disco-bon-blue.png","disco-bon-purple":"Character/disco-bon-purple.png","disco-bon-pink":"Character/disco-bon-pink.png","clock-bon":"Character/clock-bon.png","mrbon-star":"Character/mrbon-star.png","plant-bon":"Character/plant-bon.png","mrbon-glitch":"Character/mrbon-glitch.png","alien-bon":"Character/alien-bon.png","robon-phase-1-5":"Character/robon-phase-1-5.png","mrbon-plushie":"Character/mrbon-plushie.png","skateboard-bon":"Character/skateboard-bon.png","boxing-bon":"Character/boxing-bon.png","chef-bon":"Character/chef-bon.png","general-bon":"Character/general-bon.png","mini-bon": "Character/mini-bon.png", "bon-saw": "Character/bon-saw.png", "mrbon-bee": "Character/mrbon-bee.png", "mrbon-toxic": "Character/MrBon-Toxic.png", "cartoon-bon": "Character/Cartoon-Bon.png", "bonsquad": "Character/BonSquad.png", "mrbon-galaxy": "Character/mrbon-galaxy.png", "no-results": "no-results.png", "mrbonai": "Character/mrbonai.png", "mrbon-studiox": "Character/mrbon-studiox.png", "super-massive-black-hole-bon": "Character/super-massive-black-hole-bon.png", "virus-head": "mrbon-virus-head.png", "moon-bon": "Character/moon-bon.png", "moon-blood-bon": "Character/moon-blood-bon.png", "mrbon-exe": "Character/mrbon-exe.png", "mrbon-exeller": "Character/mrbon-exeller.png", "mrbon-virus": "Character/mrbon-virus.png", "mrbon-smile": "Character/mrbon-smile.png", "panda-bon": "Character/panda-bon.png", "black-bon": "Character/black-bon.png", "mrbon": "Character/mrbon.png", "mrbons": "Character/mrbons.png", "mrbonv": "Character/mrbonv.png", "mrbonx": "Character/mrbonx.png", "polar-bon": "Character/polar-bon.png", "black-hole-bon": "Character/black-hole-bon.png", "mrbon-ghost": "Character/mrbon-ghost.png", "spooky-bon": "Character/spooky-bon.png", "festive-bon": "Character/festive-bon.png", "mrbon-shadow": "Character/mrbon-shadow.png", "mrbon-void": "Character/mrbon-void.png"};
 const SCREAM="scream.mp3";
 const MEDIA={
 "virus-jump":{a:"virus-1-second-jumpscare.mp3",pk:[43, 100, 94, 87, 86, 93, 92, 92, 86, 92, 90, 91, 89, 90, 83, 93, 91, 83, 96, 94, 86, 92, 85, 88, 92, 93, 91, 83],d:1.4},
@@ -921,6 +959,9 @@ MissBin has a cute and recognizable look. She is part of MrBon's life and holds 
 - Abilities: none.`},
   {id:"b-mrbon-skeleton",builtin:true,name:"MrBon Skeleton",rarity:"Super Rare",photoURL:IMG["mrbon-skeleton"],description:`An ordinary skeleton.`},
   {id:"b-project-bon",builtin:true,name:"Project Bon",rarity:"Legendary",photoURL:IMG["project-bon"],description:`Unknown Project.`},
+  {id:"b-flash-bon",builtin:true,name:"Flash Bon",rarity:"BonMax",photoURL:IMG["flash-bon"],description:`Unknown.`},
+  {id:"b-zombie-bon",builtin:true,name:"Zombie Bon",rarity:"Epic",photoURL:IMG["zombie-bon"],description:`Unknown.`},
+  {id:"b-jester-bon",builtin:true,name:"Jester Bon",rarity:"Epic",photoURL:IMG["jester-bon"],description:`Unknown.`},
 ];
 
 const ORDER=["Original",...RAR];
@@ -1295,6 +1336,20 @@ if("serviceWorker" in navigator&&/^https?:$/.test(location.protocol))addEventLis
 /* ---- start ---- */
 legend();build();
 (()=>{let s="en";try{s=localStorage.getItem("wb-lang")||"en"}catch(e){}paintLang(s);if(s!=="en"){TL=s;setTimeout(()=>trApply(document.body),0)}})();
+</script>
+<script>
+/* IMPORTANT NOTICE: must be scrolled to the end, then the checkbox ticked. Remembered in this browser. */
+(()=>{const g=id=>document.getElementById(id),root=document.documentElement;
+  const body=g("ntext"),chk=g("nchk"),btn=g("nok"),lab=g("nlab"),hint=g("nhint");if(!body)return;
+  let read=false;
+  const check=()=>{if(read)return;if(body.scrollTop+body.clientHeight>=body.scrollHeight-12){read=true;chk.disabled=false;lab.classList.remove("dis");hint.hidden=true}};
+  body.addEventListener("scroll",check,{passive:true});addEventListener("resize",check);setTimeout(check,300);
+  chk.addEventListener("change",()=>{btn.disabled=!chk.checked});
+  btn.addEventListener("click",()=>{if(!chk.checked)return;try{localStorage.setItem("wb-notice","1")}catch(e){}root.classList.add("noticed")});
+  g("nlang").addEventListener("click",()=>g("bLang").click());
+  if(!root.classList.contains("noticed"))setTimeout(()=>body.focus({preventScroll:true}),60);
+  document.querySelectorAll("[data-ver]").forEach(e=>{e.textContent="V"+window.SITE_VERSION});
+})();
 </script>
 </body>
 </html>
