@@ -64,7 +64,7 @@ input{width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,2
 .chip{isolation:isolate;position:relative;overflow:hidden;padding:7px 12px;border-radius:999px;font-size:13px;font-weight:800;color:#10101a;border:2px solid transparent;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -2px 6px rgba(0,0,0,.2),0 4px 14px rgba(0,0,0,.3)}
 .chip::before{content:"";position:absolute;left:6%;right:6%;top:1px;height:48%;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0));z-index:-1}
 .chip.on{border-color:#fff}
-.t-rare{background:#3ddc84}.t-super-rare{background:#4aa3ff}.t-epic{background:#b45cff;color:#fff}.t-mythic{background:#ff4d6d}.t-legendary{background:#ffc83d}
+.t-rare{background:#3ddc84}.t-super-rare{background:#4aa3ff}.t-epic{background:#b45cff;color:#fff}.t-mythic{background:#ff4d6d}.t-legendary{background:#ffc83d}.t-fanmade{background:linear-gradient(135deg,#ff8a3c,#ffd400)}
 .t-bonmax{background:linear-gradient(90deg,#f33,#fa0,#ee2,#3d5,#2cf,#74f,#f4c)}
 .t-secret{background:#000;color:#fff;border-color:#fff}
 .t-bonultra{background:linear-gradient(90deg,#ffd400,#fff,#ffd400);border-color:#000}
@@ -183,6 +183,7 @@ html.noticed #notice{display:none}
 .fm-warn p{margin:8px 0;color:#e6e8f5}
 .fm-warn ul{margin:8px 0 8px 22px;color:#e6e8f5}.fm-warn li{margin:5px 0}
 .fm-imp{padding:10px 12px;border-radius:12px;background:rgba(0,0,0,.25);border-left:3px solid #ffb03c}
+.box .fm-warn h3{font-size:17px;margin:0 0 8px}
 .fm-sign{font-weight:800;color:#fff;margin-top:12px!important}
 .fm-dl{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px}
 .fm-prev{width:84px;height:auto;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:#fff;display:block}
@@ -332,29 +333,14 @@ footer .flogo{display:inline-block;line-height:0}footer .flogo img{width:130px;h
   <div class="grid" id="grid"></div>
 </main>
 
-<section class="fanmade" id="fanmade" aria-labelledby="fmtitle">
+<section class="fanmade" id="fanmade" aria-labelledby="fmtitle" hidden>
   <div class="fm-card">
     <h2 id="fmtitle"><span class="notranslate">MrBon FANMADE</span></h2>
     <p class="fm-sub">Download the character PNG template and draw your own fan-made character.</p>
-    <div class="fm-warn" role="note">
-      <h3>⚠ CONTENT WARNING — <span class="notranslate">MrBon FANMADE</span></h3>
-      <p>Please read and respect the following rules before downloading PNG files and creating fan-made artwork.</p>
-      <ul>
-        <li>Do not present fan-made characters as official MrBon StudioX characters.</li>
-        <li>Do not create fake official sneak peeks, leaks or announcements.</li>
-        <li>Do not request publication on the official WikipediaBon website. You may share your artwork in the designated Discord channel.</li>
-        <li>Dirty, explicit or inappropriate content is not allowed.</li>
-        <li>Please respect the original characters and their designs.</li>
-        <li>Create beautiful and creative fan-made artwork!</li>
-      </ul>
-      <p class="fm-imp"><b>Important:</b> By downloading PNG files, you agree to respect these content guidelines. MrBon StudioX is not responsible for fan-made content created outside its official projects.</p>
-      <p>Thank you for respecting the rules and supporting the community!</p>
-      <p class="fm-sign notranslate">MrBon StudioX</p>
-    </div>
     <div class="fm-dl">
       <img class="fm-prev" src="Character/fanmade-template-preview.png" alt="Character PNG template to draw your own fan-made character" width="84" height="112" loading="lazy" decoding="async">
       <img class="fm-mini" src="Character/fanmade-icon-small.png" alt="MrBon FANMADE icon" width="48" height="48" loading="lazy" decoding="async">
-      <a class="btn pri" id="fmDl" href="Character/fanmade-template.png" download="MrBon-FANMADE-template.png">⬇ Download PNG</a>
+      <button class="btn pri" id="fmDl" type="button">⬇ Download PNG</button>
     </div>
   </div>
 </section>
@@ -389,6 +375,24 @@ footer .flogo{display:inline-block;line-height:0}footer .flogo img{width:130px;h
   </div>
 </div>
 <div class="ov" id="ovDet" hidden><div class="box det" id="det"></div></div>
+<div class="ov" id="ovFm" hidden><div class="box" role="dialog" aria-modal="true" aria-labelledby="fmWarnT">
+    <div class="fm-warn">
+      <h3 id="fmWarnT">⚠ CONTENT WARNING — <span class="notranslate">MrBon FANMADE</span></h3>
+      <p>Please read and respect the following rules before downloading PNG files and creating fan-made artwork.</p>
+      <ul>
+        <li>Do not present fan-made characters as official MrBon StudioX characters.</li>
+        <li>Do not create fake official sneak peeks, leaks or announcements.</li>
+        <li>Do not request publication on the official WikipediaBon website. You may share your artwork in the designated Discord channel.</li>
+        <li>Dirty, explicit or inappropriate content is not allowed.</li>
+        <li>Please respect the original characters and their designs.</li>
+        <li>Create beautiful and creative fan-made artwork!</li>
+      </ul>
+      <p class="fm-imp"><b>Important:</b> By downloading PNG files, you agree to respect these content guidelines. MrBon StudioX is not responsible for fan-made content created outside its official projects.</p>
+      <p>Thank you for respecting the rules and supporting the community!</p>
+      <p class="fm-sign notranslate">MrBon StudioX</p>
+    </div>
+  <div class="row"><button class="btn" id="fmCancel" type="button">Cancel</button><a class="btn pri" id="fmGo" href="Character/fanmade-template.png" download="MrBon-FANMADE-template.png">⬇ Agree &amp; Download</a></div>
+</div></div>
 <div class="ov" id="ovCred" hidden><div class="box" role="dialog" aria-modal="true" aria-labelledby="credT">
   <h3 id="credT">Credits</h3>
   <ul class="cred">
@@ -1165,7 +1169,7 @@ function tick(ts){requestAnimationFrame(tick);if(document.hidden||!FX.length)ret
 requestAnimationFrame(tick);
 
 /* ---- gallery ---- */
-let term="",rf="",LIST=[],shown=0;const PAGE=matchMedia("(max-width:520px)").matches?8:6;
+let fm=false,term="",rf="",LIST=[],shown=0;const PAGE=matchMedia("(max-width:520px)").matches?8:6;
 const mio=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting))more()},{rootMargin:"600px"});
 function card(c){
   const d=document.createElement("div");d.className="card "+slug(c.rarity)+(c.fx?" "+c.fx:"")+(c.colors?" disco":"");
@@ -1182,6 +1186,7 @@ function build(){
   const q=term.trim().toLowerCase();
   LIST=ALL.filter(c=>(!rf||c.rarity===rf)&&(!q||(c.name+" "+c.rarity+" "+(c.aka||"")).toLowerCase().includes(q)));
   const g=$("grid");g.innerHTML="";FX.length=0;mio.disconnect();shown=0;
+  $("fanmade").hidden=!fm;if(fm){$("cnt").textContent="";return}
   $("cnt").textContent=(q||rf?"Found: ":"Total: ")+LIST.length;
   if(!LIST.length){
     const e=document.createElement("div");e.className="empty";const im=new Image();im.src=IMG["no-results"];im.alt="";im.style.cssText="width:min(260px,70%);height:auto;display:block;margin:0 auto 14px";
@@ -1193,6 +1198,7 @@ function more(){
   /* shows PAGE (6) more cards each time "Scroll more" is pressed; search and rarity filters always work on ALL characters */
   const g=$("grid"),w0=$("sent");if(w0)w0.remove();
   LIST.slice(shown,shown+PAGE).forEach(c=>g.appendChild(card(c)));shown=Math.min(shown+PAGE,LIST.length);
+  $("fanmade").hidden=!(rf==="Developer"&&shown>=LIST.length);
   if(shown<LIST.length){
     const w=document.createElement("div");w.id="sent";w.className="moreW";
     const b=document.createElement("button");b.type="button";b.className="btn more";b.append("Scroll more ");
@@ -1200,10 +1206,12 @@ function more(){
     b.onclick=()=>more();w.appendChild(b);g.appendChild(w)}
   if(TL!=="en")setTimeout(()=>trApply(g),0);
 }
-$("q").addEventListener("input",e=>{term=e.target.value;build()});
+$("q").addEventListener("input",e=>{term=e.target.value;if(fm){fm=false;legend()}build()});
 function legend(){const l=$("legend");l.innerHTML="";RAR.forEach(r=>{const b=document.createElement("button");
   b.className="chip notranslate t-"+r.toLowerCase().replace(/\s+/g,"-")+(rf===r?" on":"");b.textContent=r;b.setAttribute("aria-pressed",rf===r);
-  b.onclick=()=>{rf=rf===r?"":r;legend();build()};l.appendChild(b)})}
+  b.onclick=()=>{fm=false;rf=rf===r?"":r;legend();build()};l.appendChild(b)});
+  const f=document.createElement("button");f.type="button";f.className="chip notranslate t-fanmade"+(fm?" on":"");f.textContent="Fanmade";f.setAttribute("aria-pressed",fm);
+  f.onclick=()=>{fm=!fm;rf="";term=$("q").value="";legend();build()};l.appendChild(f)}
 io.observe($("legend"));
 
 /* ---- character page ---- */
@@ -1339,6 +1347,7 @@ function setLang(code){
   TL=code;trFail=trOk=0;trWarn=false;toast("Translating…");trApply(document.body);
 }
 $("bLang").onclick=()=>{$("lgQ").value="";langList();show("ovLang");setTimeout(()=>$("lgQ").focus(),50)};
+$("fmDl").onclick=()=>show("ovFm");$("fmCancel").onclick=()=>hide("ovFm");$("fmGo").onclick=()=>setTimeout(()=>hide("ovFm"),100);
 $("bCred").onclick=()=>show("ovCred");$("credClose").onclick=()=>hide("ovCred");
 $("lgQ").addEventListener("input",langList);$("lgClose").onclick=()=>hide("ovLang");
 
