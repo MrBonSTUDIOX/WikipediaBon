@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d1020">
+<title>Privacy Policy — WikipediaBon</title>
+<link rel="canonical" href="https://wikipediabon.com/privacy-policy.html">
+<link rel="icon" href="mrbon-icon.png">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(60vmax 60vmax at 0 0,rgba(59,107,255,.35),transparent 70%) #0d1020;color:#f3efe8;font:16px/1.6 system-ui,sans-serif;min-height:100vh;padding:16px}
+.wrap{max-width:760px;margin:0 auto;padding:24px;border-radius:28px;border:1px solid rgba(255,255,255,.3);background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.04) 45%,rgba(255,255,255,.09));box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 12px 40px rgba(0,0,0,.35);overflow-wrap:anywhere}
+h1{font-size:28px;margin:12px 0}h2{font-size:19px;margin:22px 0 6px}p,ul{margin:8px 0}ul{padding-inline-start:22px}a{color:#8fc2ff}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a href="./">← WikipediaBon</a>
+<h1>Privacy Policy</h1>
+<p>Last updated: 16 December 2026</p>
+<p>This policy explains how WikipediaBon (wikipediabon.com), run by MrBon StudioX, handles information. Translations are automatic; the English text is the reference.</p>
+<h2>Information and how it is used</h2>
+<p>WikipediaBon has no user accounts or sign-up forms. If you email us, we receive your address and message and use them to answer you. The services below may receive technical data such as your IP address, browser type, device and pages requested.</p>
+<h2>Local storage and offline use</h2>
+<p>Your browser stores your language choice and the fact that you accepted the site notice. The site also uses a service worker, which can keep files on your device for offline reading. You can delete this data in your browser settings.</p>
+<h2>Cookies and advertising</h2>
+<p>This site loads Google AdSense. Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites. Google’s advertising cookies enable it and its partners to serve ads based on visits to this and/or other sites. Cookies, local storage and similar identifiers may also be used to measure ads and prevent fraud. Other advertising providers working with Google may process data in the same way.</p>
+<ul><li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">How Google uses cookies in advertising</a></li>
+<li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites that use its services</a></li></ul>
+<h2>Personalized and non-personalized ads</h2>
+<p>Personalized ads are chosen using information about your earlier activity. Non-personalized ads are based mainly on the page content and general location, but may still use cookies or identifiers for frequency limits, reporting and security.</p>
+<h2>Your choices</h2>
+<ul><li>Turn off personalized advertising in <a href="https://adssettings.google.com" target="_blank" rel="noopener">Google Ads Settings</a>.</li>
+<li>Opt out of some third-party vendors at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener">aboutads.info</a>.</li>
+<li>Block or delete cookies in your browser.</li>
+<li>In the European Economic Area, the United Kingdom and Switzerland, use the consent message, when shown, to accept, refuse or manage advertising choices.</li></ul>
+<h2>Other services</h2>
+<ul><li>GitHub Pages hosts the website.</li>
+<li>Google Translate receives page text when you choose a language other than English.</li>
+<li>flagcdn.com provides the flag images in the language menu.</li></ul>
+<p>Links to other websites are covered by their own policies.</p>
+<h2>Your rights</h2>
+<p>Depending on where you live, including the European Union, you may ask to access, correct, delete or restrict your personal data, object to its use, withdraw consent, or complain to your data protection authority. For data held by Google or other providers, you can also use their privacy tools.</p>
+<h2>Changes and contact</h2>
+<p>We may update this policy and will change the date above. Contact MrBon StudioX: <a class="notranslate" href="mailto:ironturbomax@gmail.com">ironturbomax@gmail.com</a></p>
+</main>
+<script>
+(async()=>{let l="en";try{l=localStorage.getItem("wb-lang")||"en"}catch(e){}if(l==="en")return;
+const w=document.createTreeWalker(document.querySelector(".wrap"),4),a=[];while(w.nextNode()){const n=w.currentNode;if(n.nodeValue.trim()&&!n.parentElement.closest(".notranslate"))a.push(n)}
+for(const n of a)try{const r=await fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&dt=t&tl="+encodeURIComponent(l)+"&q="+encodeURIComponent(n.nodeValue.trim()));const j=await r.json();n.nodeValue=" "+j[0].map(x=>x[0]).join("")+" "}catch(e){return}
+document.documentElement.lang=l;if(["ar","iw","fa","ur"].includes(l))document.documentElement.dir="rtl"})();
+</script>
+</body>
+</html>

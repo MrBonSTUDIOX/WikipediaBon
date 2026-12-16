@@ -210,7 +210,8 @@ html.noticed #notice{display:none}
 .lg:hover{background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.06));box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}.lg small{color:var(--mut);margin-left:auto}
 .lgl{max-height:50svh;overflow:auto;margin-top:12px}
 footer{text-align:center;padding:40px 16px calc(34px + env(safe-area-inset-bottom));margin:50px 12px 12px;border-radius:28px;border:1px solid rgba(255,255,255,.3);background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.04) 45%,rgba(255,255,255,.09));box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -1px 0 rgba(255,255,255,.12),0 12px 40px rgba(0,0,0,.35)}
-footer a{display:inline-block}footer img{width:84px;height:auto;transition:transform .3s}footer a:hover img{transform:rotate(-8deg) scale(1.1)}
+footer a{display:inline-block}
+.flinks{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;margin-top:10px}.flinks a{color:#8fc2ff;padding:8px 4px}footer img{width:84px;height:auto;transition:transform .3s}footer a:hover img{transform:rotate(-8deg) scale(1.1)}
 footer .btn.studiox{display:inline-flex;padding:7px 20px 7px 7px;gap:12px;font-size:17px;font-weight:800}
 footer .studiox img{width:46px;height:46px;border-radius:50%;background:#fff;object-fit:contain;flex:none}
 footer p{margin-top:10px;color:var(--mut);font-size:14px}
@@ -355,20 +356,20 @@ footer .flogo{display:inline-block;line-height:0}footer .flogo img{width:130px;h
     <h2>How to Draw MrBon?</h2>
     <button class="btn pri" id="tutBtn" type="button" aria-expanded="false" aria-controls="tutBody">▶ Watch Tutorial</button>
     <div id="tutBody" hidden>
-    <ol class="tut-list">
-      <li><p>1. Draw the head.</p><img src="Character/draw-mrbon-1.png" alt="How to draw MrBon, step 1" loading="lazy" decoding="async"></li>
-      <li><p>2. Place the head at the top of the page.</p><img src="Character/draw-mrbon-2.png" alt="How to draw MrBon, step 2" loading="lazy" decoding="async"></li>
-      <li><p>3. Draw two ears.</p><img src="Character/draw-mrbon-3.png" alt="How to draw MrBon, step 3" loading="lazy" decoding="async"></li>
-      <li><p>4. Draw the scarf.</p><img src="Character/draw-mrbon-4.png" alt="How to draw MrBon, step 4" loading="lazy" decoding="async"></li>
-      <li><p>5. Draw the upper body.</p><img src="Character/draw-mrbon-5.png" alt="How to draw MrBon, step 5" loading="lazy" decoding="async"></li>
-      <li><p>6. Draw two legs.</p><img src="Character/draw-mrbon-6.png" alt="How to draw MrBon, step 6" loading="lazy" decoding="async"></li>
-      <li><p>7. Draw two arms.</p><img src="Character/draw-mrbon-7.png" alt="How to draw MrBon, step 7" loading="lazy" decoding="async"></li>
-      <li><p>8. Draw a smiling mouth.</p><img src="Character/draw-mrbon-8.png" alt="How to draw MrBon, step 8" loading="lazy" decoding="async"></li>
-      <li><p>9. Open the mouth.</p><img src="Character/draw-mrbon-9.png" alt="How to draw MrBon, step 9" loading="lazy" decoding="async"></li>
-      <li><p>10. Draw the teeth.</p><img src="Character/draw-mrbon-10.png" alt="How to draw MrBon, step 10" loading="lazy" decoding="async"></li>
-      <li><p>11. Draw the nose and two eyes.</p><img src="Character/draw-mrbon-11.png" alt="How to draw MrBon, step 11" loading="lazy" decoding="async"></li>
-      <li><p>12. Add color.</p><img src="Character/draw-mrbon-12.png" alt="How to draw MrBon, step 12" loading="lazy" decoding="async"></li>
-    </ol>
+    <div class="tut-list">
+      <div><p>1. Draw the head.</p><img src="Character/draw-mrbon-1.png" alt="How to draw MrBon, step 1" loading="lazy" decoding="async"></div>
+      <div><p>2. Place the head at the top of the page.</p><img src="Character/draw-mrbon-2.png" alt="How to draw MrBon, step 2" loading="lazy" decoding="async"></div>
+      <div><p>3. Draw two ears.</p><img src="Character/draw-mrbon-3.png" alt="How to draw MrBon, step 3" loading="lazy" decoding="async"></div>
+      <div><p>4. Draw the scarf.</p><img src="Character/draw-mrbon-4.png" alt="How to draw MrBon, step 4" loading="lazy" decoding="async"></div>
+      <div><p>5. Draw the upper body.</p><img src="Character/draw-mrbon-5.png" alt="How to draw MrBon, step 5" loading="lazy" decoding="async"></div>
+      <div><p>6. Draw two legs.</p><img src="Character/draw-mrbon-6.png" alt="How to draw MrBon, step 6" loading="lazy" decoding="async"></div>
+      <div><p>7. Draw two arms.</p><img src="Character/draw-mrbon-7.png" alt="How to draw MrBon, step 7" loading="lazy" decoding="async"></div>
+      <div><p>8. Draw a smiling mouth.</p><img src="Character/draw-mrbon-8.png" alt="How to draw MrBon, step 8" loading="lazy" decoding="async"></div>
+      <div><p>9. Open the mouth.</p><img src="Character/draw-mrbon-9.png" alt="How to draw MrBon, step 9" loading="lazy" decoding="async"></div>
+      <div><p>10. Draw the teeth.</p><img src="Character/draw-mrbon-10.png" alt="How to draw MrBon, step 10" loading="lazy" decoding="async"></div>
+      <div><p>11. Draw the nose and two eyes.</p><img src="Character/draw-mrbon-11.png" alt="How to draw MrBon, step 11" loading="lazy" decoding="async"></div>
+      <div><p>12. Add color.</p><img src="Character/draw-mrbon-12.png" alt="How to draw MrBon, step 12" loading="lazy" decoding="async"></div>
+    </div>
     <p><b>That’s it! You’ve drawn MrBon!</b></p>
     <p>Created by <span class="notranslate">Asadullah Elchoev</span></p>
     </div>
@@ -378,6 +379,7 @@ footer .flogo{display:inline-block;line-height:0}footer .flogo img{width:130px;h
 <footer>
   <a class="flogo" href="https://mrbonstudiox.github.io/MrBon.StudioX/" target="_blank" rel="noopener" aria-label="MrBon StudioX"><img alt="MrBon StudioX" src="mrbon-studiox.png" width="130" height="130" decoding="async"></a>
   <p>Created by MrBon StudioX.</p>
+  <nav class="flinks" aria-label="Footer"><a href="https://mrbonstudiox.github.io/MrBon.StudioX/" target="_blank" rel="noopener">About Us</a><a href="privacy-policy.html">Privacy Policy</a><a href="contact.html">Contact</a></nav>
   <p class="verp notranslate">WikipediaBon <b data-ver>V2.0</b></p>
   <p class="apkp" id="apkNote">📱 Recommended: install the Android app to read offline. <a href="WikipediaBon.apk" download>Download APK</a></p>
 </footer>

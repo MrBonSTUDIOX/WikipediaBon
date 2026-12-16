@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d1020">
+<title>Contact — WikipediaBon</title>
+<link rel="canonical" href="https://wikipediabon.com/contact.html">
+<link rel="icon" href="mrbon-icon.png">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(60vmax 60vmax at 0 0,rgba(59,107,255,.35),transparent 70%) #0d1020;color:#f3efe8;font:16px/1.6 system-ui,sans-serif;min-height:100vh;padding:16px}
+.wrap{max-width:760px;margin:0 auto;padding:24px;border-radius:28px;border:1px solid rgba(255,255,255,.3);background:linear-gradient(145deg,rgba(255,255,255,.18),rgba(255,255,255,.04) 45%,rgba(255,255,255,.09));box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 12px 40px rgba(0,0,0,.35);overflow-wrap:anywhere}
+h1{font-size:28px;margin:12px 0}h2{font-size:19px;margin:22px 0 6px}p,ul{margin:8px 0}ul{padding-inline-start:22px}a{color:#8fc2ff}
+</style>
+</head>
+<body>
+<main class="wrap">
+<a href="./">← WikipediaBon</a>
+<h1>Contact</h1>
+<p><b class="notranslate">MrBon StudioX — WikipediaBon Support</b></p>
+<p>Email: <a class="notranslate" href="mailto:ironturbomax@gmail.com">ironturbomax@gmail.com</a></p>
+<p>Write to us about the website, the characters or your privacy.</p>
+</main>
+<script>
+(async()=>{let l="en";try{l=localStorage.getItem("wb-lang")||"en"}catch(e){}if(l==="en")return;
+const w=document.createTreeWalker(document.querySelector(".wrap"),4),a=[];while(w.nextNode()){const n=w.currentNode;if(n.nodeValue.trim()&&!n.parentElement.closest(".notranslate"))a.push(n)}
+for(const n of a)try{const r=await fetch("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&dt=t&tl="+encodeURIComponent(l)+"&q="+encodeURIComponent(n.nodeValue.trim()));const j=await r.json();n.nodeValue=" "+j[0].map(x=>x[0]).join("")+" "}catch(e){return}
+document.documentElement.lang=l;if(["ar","iw","fa","ur"].includes(l))document.documentElement.dir="rtl"})();
+</script>
+</body>
+</html>
