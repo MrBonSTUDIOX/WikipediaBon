@@ -1,0 +1,23 @@
+name: Build character pages
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node build.js
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add characters llms.txt llms-full.txt sitemap.xml robots.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "Update character pages"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
