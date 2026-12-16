@@ -190,6 +190,8 @@ html.noticed #notice{display:none}
 .fm-warn ul{margin:8px 0 8px 22px;color:#e6e8f5}.fm-warn li{margin:5px 0}
 .fm-imp{padding:10px 12px;border-radius:12px;background:rgba(0,0,0,.25);border-left:3px solid #ffb03c}
 .box .fm-warn h3{font-size:17px;margin:0 0 8px}
+.fm-card.tut{margin-top:16px}.tut-list{list-style:none;margin:16px 0;padding:0;display:grid;gap:16px}
+.tut-list img{display:block;width:100%;max-width:360px;margin:8px auto 0;background:#fff;border-radius:14px}
 .fm-sign{font-weight:800;color:#fff;margin-top:12px!important}
 .fm-dl{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:20px}
 .fm-prev{width:84px;height:auto;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:#fff;display:block}
@@ -347,6 +349,28 @@ footer .flogo{display:inline-block;line-height:0}footer .flogo img{width:130px;h
       <img class="fm-prev" src="Character/fanmade-template-preview.png" alt="Character PNG template to draw your own fan-made character" width="84" height="112" loading="lazy" decoding="async">
       <img class="fm-mini" src="Character/fanmade-icon-small.png" alt="MrBon FANMADE icon" width="48" height="48" loading="lazy" decoding="async">
       <button class="btn pri" id="fmDl" type="button">⬇ Download PNG</button>
+    </div>
+  </div>
+  <div class="fm-card tut">
+    <h2>How to Draw MrBon?</h2>
+    <button class="btn pri" id="tutBtn" type="button" aria-expanded="false" aria-controls="tutBody">▶ Watch Tutorial</button>
+    <div id="tutBody" hidden>
+    <ol class="tut-list">
+      <li><p>1. Draw the head.</p><img src="Character/draw-mrbon-1.png" alt="How to draw MrBon, step 1" loading="lazy" decoding="async"></li>
+      <li><p>2. Place the head at the top of the page.</p><img src="Character/draw-mrbon-2.png" alt="How to draw MrBon, step 2" loading="lazy" decoding="async"></li>
+      <li><p>3. Draw two ears.</p><img src="Character/draw-mrbon-3.png" alt="How to draw MrBon, step 3" loading="lazy" decoding="async"></li>
+      <li><p>4. Draw the scarf.</p><img src="Character/draw-mrbon-4.png" alt="How to draw MrBon, step 4" loading="lazy" decoding="async"></li>
+      <li><p>5. Draw the upper body.</p><img src="Character/draw-mrbon-5.png" alt="How to draw MrBon, step 5" loading="lazy" decoding="async"></li>
+      <li><p>6. Draw two legs.</p><img src="Character/draw-mrbon-6.png" alt="How to draw MrBon, step 6" loading="lazy" decoding="async"></li>
+      <li><p>7. Draw two arms.</p><img src="Character/draw-mrbon-7.png" alt="How to draw MrBon, step 7" loading="lazy" decoding="async"></li>
+      <li><p>8. Draw a smiling mouth.</p><img src="Character/draw-mrbon-8.png" alt="How to draw MrBon, step 8" loading="lazy" decoding="async"></li>
+      <li><p>9. Open the mouth.</p><img src="Character/draw-mrbon-9.png" alt="How to draw MrBon, step 9" loading="lazy" decoding="async"></li>
+      <li><p>10. Draw the teeth.</p><img src="Character/draw-mrbon-10.png" alt="How to draw MrBon, step 10" loading="lazy" decoding="async"></li>
+      <li><p>11. Draw the nose and two eyes.</p><img src="Character/draw-mrbon-11.png" alt="How to draw MrBon, step 11" loading="lazy" decoding="async"></li>
+      <li><p>12. Add color.</p><img src="Character/draw-mrbon-12.png" alt="How to draw MrBon, step 12" loading="lazy" decoding="async"></li>
+    </ol>
+    <p><b>That’s it! You’ve drawn MrBon!</b></p>
+    <p>Created by <span class="notranslate">Asadullah Elchoev</span></p>
     </div>
   </div>
 </section>
@@ -1362,6 +1386,7 @@ function setLang(code){
 }
 $("bLang").onclick=()=>{$("lgQ").value="";langList();show("ovLang");setTimeout(()=>$("lgQ").focus(),50)};
 $("fmDl").onclick=()=>show("ovFm");$("fmCancel").onclick=()=>hide("ovFm");$("fmGo").onclick=()=>setTimeout(()=>hide("ovFm"),100);
+$("tutBtn").onclick=e=>{const b=$("tutBody");b.hidden=!b.hidden;e.currentTarget.setAttribute("aria-expanded",!b.hidden);e.currentTarget.textContent=b.hidden?"▶ Watch Tutorial":"✕ Hide Tutorial"};
 $("bCred").onclick=()=>show("ovCred");$("credClose").onclick=()=>hide("ovCred");
 $("lgQ").addEventListener("input",langList);$("lgClose").onclick=()=>hide("ovLang");
 
