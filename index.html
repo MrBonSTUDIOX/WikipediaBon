@@ -60,6 +60,12 @@ h2{font-size:clamp(26px,5vw,40px);margin-bottom:6px}
 .srch input{flex:1;min-width:200px;font-size:16px;padding:14px 18px 14px 48px;border-radius:999px;border:1px solid rgba(255,255,255,.34);color:#fff;font:inherit;font-size:16px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='white' stroke-opacity='.75' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5'/%3E%3C/svg%3E") no-repeat 18px center,linear-gradient(135deg,rgba(255,255,255,.22),rgba(255,255,255,.05) 55%,rgba(255,255,255,.12));box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -1px 0 rgba(255,150,210,.35),0 8px 24px rgba(0,0,0,.28)}
 input{width:100%;padding:12px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#fff;font:inherit}
 .srch span{color:var(--mut);font-size:14px}
+.pager{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;margin-top:8px}
+.pager i{flex-basis:100%}.pager form{display:flex;gap:8px}
+.pager button,.pager input{height:44px;min-width:44px;padding:0 12px;border-radius:14px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font:inherit;font-weight:800;font-size:16px}
+.pager button{cursor:pointer}.pager button:hover{background:rgba(255,255,255,.22)}
+.pager input{width:90px;text-align:center}
+.pager button.on,.pager form button{background:linear-gradient(135deg,#5b6cff,#8a4dff);border-color:#fff;box-shadow:0 4px 14px rgba(90,80,255,.5)}
 .legend{display:flex;gap:8px;flex-wrap:wrap;margin:-6px 0 22px}
 .chip{isolation:isolate;position:relative;overflow:hidden;padding:7px 12px;border-radius:999px;font-size:13px;font-weight:800;color:#10101a;border:2px solid transparent;box-shadow:inset 0 1px 0 rgba(255,255,255,.8),inset 0 -2px 6px rgba(0,0,0,.2),0 4px 14px rgba(0,0,0,.3)}
 .chip::before{content:"";position:absolute;left:6%;right:6%;top:1px;height:48%;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0));z-index:-1}
@@ -1169,7 +1175,7 @@ function tick(ts){requestAnimationFrame(tick);if(document.hidden||!FX.length)ret
 requestAnimationFrame(tick);
 
 /* ---- gallery ---- */
-let fm=false,term="",rf="",LIST=[],shown=0;const PAGE=matchMedia("(max-width:520px)").matches?8:6;
+let fm=false,term="",rf="",LIST=[],page=1;const PAGE=matchMedia("(max-width:520px)").matches?8:6;
 const mio=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting))more()},{rootMargin:"600px"});
 function card(c){
   const d=document.createElement("div");d.className="card "+slug(c.rarity)+(c.fx?" "+c.fx:"")+(c.colors?" disco":"");
@@ -1185,7 +1191,7 @@ function card(c){
 function build(){
   const q=term.trim().toLowerCase();
   LIST=ALL.filter(c=>(!rf||c.rarity===rf)&&(!q||(c.name+" "+c.rarity+" "+(c.aka||"")).toLowerCase().includes(q)));
-  const g=$("grid");g.innerHTML="";FX.length=0;mio.disconnect();shown=0;
+  const g=$("grid");g.innerHTML="";FX.length=0;mio.disconnect();page=1;
   $("fanmade").hidden=!fm;if(fm){$("cnt").textContent="";return}
   $("cnt").textContent=(q||rf?"Found: ":"Total: ")+LIST.length;
   if(!LIST.length){
@@ -1195,15 +1201,23 @@ function build(){
   more();
 }
 function more(){
-  /* shows PAGE (6) more cards each time "Scroll more" is pressed; search and rarity filters always work on ALL characters */
-  const g=$("grid"),w0=$("sent");if(w0)w0.remove();
-  LIST.slice(shown,shown+PAGE).forEach(c=>g.appendChild(card(c)));shown=Math.min(shown+PAGE,LIST.length);
-  $("fanmade").hidden=!(rf==="Developer"&&shown>=LIST.length);
-  if(shown<LIST.length){
-    const w=document.createElement("div");w.id="sent";w.className="moreW";
-    const b=document.createElement("button");b.type="button";b.className="btn more";b.append("Scroll more ");
-    const n=document.createElement("span");n.className="notranslate";n.textContent="("+shown+" / "+LIST.length+")";b.appendChild(n);
-    b.onclick=()=>more();w.appendChild(b);g.appendChild(w)}
+  /* one page of PAGE cards; search and rarity filters always work on ALL characters */
+  const g=$("grid"),N=Math.max(1,Math.ceil(LIST.length/PAGE));page=Math.min(Math.max(page,1),N);g.innerHTML="";FX.length=0;
+  LIST.slice((page-1)*PAGE,page*PAGE).forEach(c=>g.appendChild(card(c)));
+  $("fanmade").hidden=!(rf==="Developer"&&page===N);
+  if(N>1){
+    const w=document.createElement("nav");w.className="pager notranslate";w.setAttribute("aria-label","Pages");
+    const go=p=>{page=p;more();$("legend").scrollIntoView({behavior:"smooth"})};
+    const btn=(t,p,l)=>{const x=document.createElement("button");x.type="button";x.textContent=t;x.setAttribute("aria-label",l||"Page "+p);
+      if(p===page&&!l){x.className="on";x.setAttribute("aria-current","page")}x.onclick=()=>go(p);w.appendChild(x)};
+    const from=Math.max(1,Math.min(page-4,N-8)),to=Math.min(N,from+8);
+    if(page>1){btn("«",1,"First page");btn("‹",page-1,"Previous page")}
+    for(let p=from;p<=to;p++)btn(p,p);
+    const br=document.createElement("i");w.appendChild(br);
+    if(page<N){btn("›",page+1,"Next page");btn("»",N,"Last page")}
+    const f=document.createElement("form"),i=document.createElement("input"),ok=document.createElement("button");
+    i.type="number";i.min=1;i.max=N;i.placeholder="page";i.setAttribute("aria-label","Page number");ok.textContent="Go";
+    f.append(i,ok);f.onsubmit=e=>{e.preventDefault();const p=parseInt(i.value,10);if(p)go(p)};w.appendChild(f);g.appendChild(w)}
   if(TL!=="en")setTimeout(()=>trApply(g),0);
 }
 $("q").addEventListener("input",e=>{term=e.target.value;if(fm){fm=false;legend()}build()});
