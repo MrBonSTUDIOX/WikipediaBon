@@ -72,6 +72,10 @@
 - [MissBin](https://wikipediabon.com/characters/missbin/) — Original
 - [MrBon Skeleton](https://wikipediabon.com/characters/mrbon-skeleton/) — Super Rare
 - [Project Bon](https://wikipediabon.com/characters/project-bon/) — Legendary
+- [Flash Bon](https://wikipediabon.com/characters/flash-bon/) — BonMax
+- [Zombie Bon](https://wikipediabon.com/characters/zombie-bon/) — Epic
+- [Jester Bon](https://wikipediabon.com/characters/jester-bon/) — Epic
+- [Parkour Bon](https://wikipediabon.com/characters/parkour-bon/) — Secret
 
 ## Content policy
 
